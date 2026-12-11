@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ajubarber · prévia</title>
+<style>
+:root{--c:#e0e0e0;--bg:#0e0e10;--card:#17171a;--tx:#f2efe9;--mu:#a19d96;--ln:#2a2a2e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:84px}
+a{color:inherit}
+.previa{background:#2b2410;color:#f3dc9a;font-size:12.5px;text-align:center;padding:7px 12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.hero{padding:56px 0 40px;border-bottom:1px solid var(--ln);background:radial-gradient(ellipse at 80% -20%,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%)}
+.kicker{color:var(--c);letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:600}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(40px,9vw,76px);line-height:1.02;margin:10px 0 14px}
+.tag{color:var(--mu);font-size:18px;max-width:34ch}
+.nota{display:inline-block;margin-top:18px;font-size:13px;color:var(--mu);border:1px solid var(--ln);border-radius:99px;padding:4px 12px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.pri{background:var(--c);color:#111}
+.btn.sec{border:1px solid var(--ln);color:var(--tx)}
+main.grid{display:grid;gap:20px;padding:32px 0}
+.bloco{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:24px}
+h2{font-family:Georgia,serif;font-weight:400;font-size:26px;margin-bottom:16px}
+.abas{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;scrollbar-width:none}
+.aba{flex:none;background:transparent;border:1px solid var(--ln);color:var(--mu);border-radius:99px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.aba.on{background:var(--tx);color:#111;border-color:var(--tx)}
+.menu{list-style:none}
+.painel{display:none}.painel.on{display:block}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--ln)}
+.menu li:last-child{border-bottom:0}
+.menu .dots{flex:1;border-bottom:1px dotted #3a3a40;transform:translateY(-4px);min-width:16px}
+.menu .p{color:var(--c);white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.destaque .menu .s{max-width:70%}
+.obs,.pag,.vazio{color:var(--mu);font-size:14px;margin-top:12px}
+.vazio{font-size:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:14px}
+dt{color:var(--mu)}
+.end{font-size:17px}
+footer{color:var(--mu);font-size:13px;padding:24px 0 40px;text-align:center}
+.barra{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(14,14,16,.92);backdrop-filter:blur(10px);border-top:1px solid var(--ln)}
+.barra .btn{flex:1;min-height:48px;padding:0 12px}
+@media(min-width:820px){
+  body{padding-bottom:0}
+  .barra{display:none}
+  main.grid{grid-template-columns:1.4fr 1fr;align-items:start}
+  #servicos{grid-row:span 3}
+  header.hero{padding:88px 0 64px}
+}
+@media(min-width:600px) and (max-width:819px){main.grid{grid-template-columns:1fr 1fr} #servicos{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<div class="previa">Prévia criada por Lucas · Camada Visual para apresentação. Não é o site oficial.</div>
+<header class="hero"><div class="wrap">
+  <div class="kicker">Barbearia · Aracaju</div>
+  <h1>Ajubarber</h1>
+  <p class="tag">Corte, barba e cuidados no Alameda Mall, com o barbeiro que você escolher.</p>
+  <span class="nota">★ 4,9 no Google · 138 avaliações</span>
+  <div class="ctas">
+    <a class="btn pri" href="https://sites.appbarber.com.br/ajubarber-3kj2" target="_blank" rel="noopener">Agendar pelo AppBarber</a>
+    <a class="btn sec" href="#servicos">Ver serviços e valores</a>
+  </div>
+</div></header>
+<div class="wrap"><main class="grid">
+  <section class="bloco" id="servicos"><h2>Serviços e valores</h2><div class="abas"><button class="aba on" data-i="0">Cabelo</button><button class="aba" data-i="1">Barba</button><button class="aba" data-i="2">Tratamentos</button><button class="aba" data-i="3">Mãos e pés</button><button class="aba" data-i="4">Pacote</button></div><ul class="menu painel on" data-i="0"><li><span class="s">Corte</span><span class="dots"></span><span class="p">R$&nbsp;65</span></li><li><span class="s">Corte com Tk Master</span><span class="dots"></span><span class="p">R$&nbsp;80</span></li><li><span class="s">Corte feminino</span><span class="dots"></span><span class="p">R$&nbsp;100</span></li><li><span class="s">Acabamento</span><span class="dots"></span><span class="p">R$&nbsp;25</span></li><li><span class="s">Escova masculina</span><span class="dots"></span><span class="p">R$&nbsp;40</span></li></ul><ul class="menu painel" data-i="1"><li><span class="s">Barba</span><span class="dots"></span><span class="p">R$&nbsp;65</span></li><li><span class="s">Barba premium</span><span class="dots"></span><span class="p">R$&nbsp;95</span></li><li><span class="s">Corte e barba</span><span class="dots"></span><span class="p">R$&nbsp;130</span></li></ul><ul class="menu painel" data-i="2"><li><span class="s">Selagem</span><span class="dots"></span><span class="p">a partir de R$&nbsp;90</span></li><li><span class="s">Hidratação</span><span class="dots"></span><span class="p">a partir de R$&nbsp;35</span></li><li><span class="s">Coloração</span><span class="dots"></span><span class="p">a partir de R$&nbsp;50</span></li><li><span class="s">Botox</span><span class="dots"></span><span class="p">a partir de R$&nbsp;100</span></li><li><span class="s">Higienização facial</span><span class="dots"></span><span class="p">R$&nbsp;55</span></li><li><span class="s">Sobrancelha</span><span class="dots"></span><span class="p">R$&nbsp;35</span></li></ul><ul class="menu painel" data-i="3"><li><span class="s">Manicure</span><span class="dots"></span><span class="p">R$&nbsp;35</span></li><li><span class="s">Pedicure</span><span class="dots"></span><span class="p">R$&nbsp;35</span></li><li><span class="s">Manicure e pedicure masculino</span><span class="dots"></span><span class="p">R$&nbsp;60</span></li><li><span class="s">Manicure e pedicure feminino</span><span class="dots"></span><span class="p">R$&nbsp;70</span></li></ul><ul class="menu painel" data-i="4"><li><span class="s">4 cortes e 2 barbas</span><span class="dots"></span><span class="p">R$&nbsp;331,50</span></li></ul></section>
+  <section class="bloco destaque"><h2>Combos</h2><ul class="menu"><li><span class="s">Combo 1 · corte, barba, sobrancelha, depilação de nariz e orelha e limpeza de pele</span><span class="dots"></span><span class="p">R$&nbsp;245</span></li><li><span class="s">Combo 2 · corte, sobrancelha e depilação de nariz e orelha</span><span class="dots"></span><span class="p">R$&nbsp;144</span></li><li><span class="s">Combo 3 · corte, barba, hidratação e limpeza de pele</span><span class="dots"></span><span class="p">R$&nbsp;189</span></li><li><span class="s">Combo 4 · corte, sobrancelha, hidratação e limpeza de pele</span><span class="dots"></span><span class="p">R$&nbsp;165</span></li><li><span class="s">Combo 5 · barba, higiene facial e epilação de nariz</span><span class="dots"></span><span class="p">R$&nbsp;132</span></li></ul></section>
+  <section class="bloco"><h2>Onde estamos</h2>
+    <p class="end">Alameda Mall · Av. Hermes Fontes, 1568 · Luzia, Aracaju/SE</p>
+    <dl><dt>Segunda a sexta</dt><dd>09h–20h</dd><dt>Sábado</dt><dd>09h–19h</dd></dl><p class="pag">Pagamento: Dinheiro, maquineta e voucher</p>
+    <div class="ctas"><a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Ajubarber%20Alameda%20Mall%20Aracaju" target="_blank" rel="noopener">Traçar rota</a></div>
+  </section>
+  <section class="bloco"><h2>Ficou com dúvida?</h2>
+    <p class="obs" style="margin:0 0 16px">Fale direto com a barbearia pelo WhatsApp.</p>
+    <a class="btn sec" href="https://wa.me/5579991516267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </section>
+</main></div>
+<footer>Ajubarber · Aracaju/SE · prévia de página</footer>
+<nav class="barra">
+  <a class="btn pri" href="https://sites.appbarber.com.br/ajubarber-3kj2" target="_blank" rel="noopener">Agendar</a>
+  <a class="btn sec" href="https://wa.me/5579991516267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+<script>
+document.querySelectorAll('.aba').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.aba,.painel').forEach(x=>x.classList.toggle('on',x.dataset.i===b.dataset.i));
+});
+</script>
+</body>
+</html>
