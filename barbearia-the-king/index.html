@@ -22,7 +22,7 @@ a{color:inherit}
 .d{font-family:var(--fd);text-transform:var(--up);letter-spacing:var(--ls);font-weight:400;line-height:.95}
 .eyebrow{color:var(--ac);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
 h2{font-family:var(--fd);text-transform:var(--up);letter-spacing:var(--ls);font-weight:400;font-size:clamp(34px,6vw,56px);line-height:1;margin-bottom:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s,filter .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;white-space:nowrap;transition:transform .15s,filter .15s}
 .btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
 .btn.pri{background:var(--ac);color:var(--on)}
 .btn.sec{border:1.5px solid currentColor;color:inherit;background:transparent}
@@ -46,6 +46,7 @@ h2{font-family:var(--fd);text-transform:var(--up);letter-spacing:var(--ls);font-
 .nota,.selo{font-size:13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.25);backdrop-filter:blur(6px)}
 .nota b{color:var(--ac)}
 .hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero .ctas .btn{flex:1 1 auto}
 .hero .btn.sec{color:#fff}
 /* faixa */
 .faixa{background:var(--ac);color:var(--on);overflow:hidden;white-space:nowrap;padding:14px 0}
@@ -129,7 +130,7 @@ footer{color:var(--mu);font-size:13px;padding:10px 20px 40px;text-align:center}
   .hero .frame::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--ac);border-radius:36px;z-index:-1}
   .final{max-width:1120px;margin:0 auto 48px}
 }
-@media(max-width:959px){.hero .grid{display:contents}.hero .frame{position:absolute;inset:0}.nav .links .btn{display:none}}
+@media(max-width:959px){.hero .ctas .btn.sec{display:none}.hero .grid{display:contents}.hero .frame{position:absolute;inset:0}.nav .links .btn{display:none}}
 </style>
 </head>
 <body>
