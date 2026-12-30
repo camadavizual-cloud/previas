@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Clínica Dr. Aparecido Oliveira | Ribeira do Pombal, BA</title>
+<meta name="description" content="Consultas médicas, odontologia e exames laboratoriais na Rua João Fernandes da Gama, 160, Centro de Ribeira do Pombal. Veja os horários e fale com a clínica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Red+Hat+Display:wght@500;600;700;800;900&amp;display=swap">
+<style>
+:root {
+  --ink:#15161b; --paper:#f2f1ec; --teal:#049c9c; --deep:#0c5f60; --brown:#392b25;
+  --amber:#e9a13b; --bright:#63dbd4; --body:#3b4544;
+  --sans:"Red Hat Display",Arial,sans-serif;
+  --serif:Newsreader,Georgia,"Times New Roman",serif;
+  --edge:max(6.15vw,calc((100vw - 1200px)/2));
+  --track:calc(var(--edge) + 12px);
+  --dock:calc(78px + env(safe-area-inset-bottom,0px));
+}
+* { box-sizing:border-box }
+html { scroll-padding-bottom:var(--dock); background:var(--ink) }
+body { margin:0; color:var(--body); font:400 19px/1.42 var(--serif); background:var(--paper); -webkit-font-smoothing:antialiased }
+h1,h2,h3,p,figure,blockquote { margin:0 }
+h1,h2,h3 { font:800 1em/1.04 var(--sans); letter-spacing:-.052em }
+em { font:400 italic 1.1em/1 var(--serif); letter-spacing:-.045em }
+a { color:inherit; text-decoration:none; text-underline-offset:.22em }
+a:focus-visible { outline:3px solid currentColor; outline-offset:5px }
+svg,img { display:block }
+svg { flex:none }
+img { width:100%; height:auto; object-fit:cover }
+.defs { position:absolute; width:0; height:0 }
+.icon { width:1.25em; height:1.25em; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+.preview { padding:8px 12px; text-align:center; color:#fff; background:#094d4f; font:600 12px/1.35 var(--sans); text-wrap:balance }
+.hero { position:relative; isolation:isolate; color:white; background:var(--ink) }
+.header,.footer { display:flex; align-items:center; justify-content:space-between; padding:20px var(--edge) }
+.brand { font:800 clamp(10px,2.95vw,15px)/1.25 var(--sans); display:inline-flex; gap:.72em; align-items:center; text-transform:uppercase; color:white; flex:none }
+.brand img { width:4.8em; max-width:72px; clip-path:url(#logo-cut); margin:-.75em; margin-right:-.58em }
+.brand b { display:flex; justify-content:space-between; font-weight:800; font-size:1.21em; color:var(--bright); line-height:1.18; margin-top:.15em }
+.brand b span { display:block }
+nav { display:flex; align-items:center; gap:2.6em; font:700 15px/1.2 var(--sans) }
+nav a { display:none }
+nav .location { display:inline-flex; font-size:13px; gap:.48em; align-items:center; min-height:44px }
+.location .icon { color:var(--bright) }
+.intro { padding:23px var(--edge) 0 }
+.eyebrow,.label { font:800 12px/1.4 var(--sans); text-transform:uppercase; letter-spacing:.145em; color:var(--deep); display:flex; gap:12px; align-items:center }
+.eyebrow { color:var(--bright); font-size:clamp(9px,2.6vw,12px); letter-spacing:.13em; gap:10px }
+.eyebrow::before,.label::before { content:""; width:2.5em; height:2px; background:var(--teal); flex:none }
+h1 { font-size:clamp(34px,11.4vw,76px); margin:17px 0 15px; line-height:1.01 }
+h1 em { color:var(--amber); font-size:1.25em; line-height:.8 }
+.intro p { max-width:23em; color:#eeeae4; font-size:clamp(18px,4.8vw,22px); line-height:1.36; text-wrap:pretty }
+.button { border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 24px; gap:11px; min-height:56px; font:800 17px/1.2 var(--sans); letter-spacing:-.018em; color:white; background:#007979; transition:background-color .18s,color .18s,transform .18s }
+.button .whatsapp { width:24px; height:24px; fill:currentColor }
+.button .arrow { width:19px; margin-left:12px; stroke-width:2 }
+.dock { position:fixed; z-index:5; bottom:0; left:0; right:0; padding:10px var(--edge) calc(12px + env(safe-area-inset-bottom,0px)); background:var(--ink); box-shadow:0 -1px 0 #ffffff1c }
+.dock .button { width:100%; min-height:56px }
+.desktop-cta { display:none }
+.rating { display:inline-flex; align-items:center; gap:10px; font:600 clamp(13px,3.6vw,15px)/1.3 var(--sans); margin-top:20px; color:#f5f3ef }
+.rating strong { font-weight:800 }
+.stars { fill:var(--amber); width:5.85em; height:1.1em }
+.night { position:relative; z-index:-1; height:clamp(340px,98vw,520px); margin-top:-32px }
+.night img { position:absolute; inset:0; height:100%; object-position:66% 67% }
+.night::after { content:""; position:absolute; inset:0; background:linear-gradient(var(--ink) 0%,rgba(21,22,27,.8) 9%,transparent 34%,transparent 77%,rgba(21,22,27,.68)) }
+.start { position:absolute; bottom:0; left:calc(var(--track) - 1px); width:2px; height:78px; background:var(--teal) }
+.down { position:absolute; top:0; left:1px; transform:translate(-50%,-50%); display:grid; place-items:center; width:40px; height:40px; border:2px solid var(--teal); border-radius:50%; background:var(--ink); color:var(--bright) }
+.down .icon { width:19px; height:19px }
+.journey,.reviews,.arrival { position:relative; isolation:isolate }
+.journey::before,.reviews::before,.arrival::before { content:""; position:absolute; top:0; bottom:0; left:calc(var(--track) - 1px); width:2px; background:var(--teal); z-index:-1 }
+.journey { padding:56px 0 62px }
+.journey h2,.step,.reviews,.arrival { padding-inline:calc(var(--track) + 35px) var(--edge) }
+h2 { color:var(--deep); font-size:clamp(36px,9.45vw,58px) }
+.journey h2 em { display:block; margin-top:.09em; font-size:.94em }
+.step { position:relative; margin-top:54px }
+.cross { position:absolute; left:var(--track); top:0; transform:translateX(-50%); width:34px; height:34px; color:#008383; background:var(--paper); box-shadow:0 0 0 5px var(--paper) }
+.label { margin-bottom:12px; font-size:12px }
+.label::before { width:24px }
+h3 { color:var(--deep); font-size:clamp(30px,8vw,43px); text-wrap:balance }
+.step p { margin-top:14px; text-wrap:pretty }
+.step p a { color:var(--deep); font-weight:500; text-decoration:underline; text-decoration-thickness:1px; white-space:nowrap }
+.step figure { margin-top:22px }
+.door img,.dentist img { aspect-ratio:4/5 }
+.door img { object-position:center 51% }
+.dentist img { object-position:27% 50% }
+.waiting figure { display:grid; grid-template-columns:3.4fr 1fr; gap:8px }
+.waiting img { height:100%; min-height:0; object-position:center 76% }
+.waiting img:first-child { aspect-ratio:4/3 }
+.waiting img:last-child { aspect-ratio:1/2.55; object-position:44% center }
+.number { font:800 98px/.92 var(--sans); color:var(--deep); letter-spacing:-.085em; margin-bottom:16px }
+.first .label { display:none }
+.consult { padding-block:43px; background:var(--deep); color:white }
+.consult::before { position:absolute; content:""; inset:0 auto 0 calc(var(--track) - 1px); background:var(--teal); width:2px }
+.consult .cross { top:43px; color:var(--bright); --paper:var(--deep); background:var(--deep); box-shadow:0 0 0 5px var(--deep) }
+.consult .label { color:#a7f1ed }
+.consult .label::before { background:var(--bright) }
+.consult h3 { color:white }
+.consult p { font-size:1.17em; line-height:1.3 }
+.reviews,.arrival { padding-block:58px; color:white }
+.reviews { background:var(--brown) }
+.reviews h2,.arrival h2 { color:white }
+.reviews h2 { font-size:clamp(31px,7.7vw,42px); text-wrap:balance }
+.score { display:flex; align-items:center; gap:23px; margin:25px 0 10px }
+.score strong { font:800 clamp(85px,21vw,144px)/1 var(--sans); letter-spacing:-.075em }
+.score .stars { font-size:clamp(16px,4.9vw,25px) }
+.reviews p { color:#f0e6dd }
+blockquote { font-size:clamp(26px,6.5vw,40px); font-style:italic; margin-top:35px; line-height:1.18; letter-spacing:-.025em; overflow-wrap:anywhere }
+cite { display:block; font:700 16px/1.4 var(--sans); letter-spacing:0; margin-top:20px; color:#f0e6dd }
+.arrival { background:var(--deep); padding-top:92px }
+.arrival::before { height:48px; bottom:auto }
+.plate { position:absolute; top:43px; left:calc(var(--track) - 13px); color:var(--paper); background:var(--ink); font:800 25px/1 var(--sans); padding:8px 18px; border:1px solid #adc8be; border-radius:5px; box-shadow:inset 0 0 0 3px var(--ink), inset 0 0 0 4px #97bcb6,0 4px 8px #001e1e50; transform:rotate(-4deg) }
+.plate::before,.plate::after { content:""; position:absolute; top:47%; left:8px; width:3px; height:3px; border-radius:50%; background:#cfdbd5 }
+.plate::after { left:auto; right:8px }
+.arrival h2 { margin:18px 0 25px; text-wrap:balance }
+.arrival h2 em { white-space:nowrap; color:#a0f2ea }
+address { font-style:normal }
+.info { display:flex; gap:14px; line-height:1.45; margin-bottom:18px }
+.info .icon { width:22px; color:#a0f2ea }
+.actions { margin-top:28px; display:flex; gap:14px; flex-wrap:wrap }
+.route { border:1px solid #b0d5d3; background:transparent }
+.footer { background:var(--ink); color:white; flex-direction:column; text-align:center; padding-block:42px 32px; gap:24px }
+.footer .brand { font-size:14px }
+.footer p { max-width:340px; color:#dddcd9; font-size:18px }
+.instagram { display:inline-flex; gap:8px; align-items:center; font:700 16px var(--sans) }
+footer { padding-bottom:var(--dock); background:var(--ink) }
+@media (max-width:360px) {
+  .header { padding-inline:5vw }
+  .brand { font-size:9.6px }
+  nav .location { font-size:12px }
+  .score { gap:13px }
+  .score strong { font-size:74px }
+  .button { padding-inline:15px }
+}
+@media (min-width:600px) and (max-width:899px) {
+  .intro p { max-width:25em }
+  .night { margin-top:-32px }
+  .night img { object-position:65% 44% }
+  .step figure { max-width:460px }
+  .waiting figure { max-width:580px }
+  .step p,.info { max-width:26em }
+  .step,.journey h2,.reviews,.arrival { padding-left:calc(var(--track) + 62px) }
+  .label { margin-bottom:16px }
+  .cross { width:42px; height:42px }
+}
+@media (min-width:900px) {
+  :root { --track:50%; --dock:0px; --edge:max(6.6vw,calc((100vw - 1280px)/2)); --gap:clamp(60px,7vw,110px) }
+  body { font-size:clamp(20px,1.72vw,24px) }
+  .preview { font-size:13px; padding:7px }
+  .hero { display:flex; flex-direction:column; min-height:clamp(680px,59vw,900px) }
+  .header { padding-block:clamp(24px,2.5vw,42px) }
+  .brand { font-size:clamp(13px,1.19vw,15px) }
+  nav a { display:block }
+  nav .location { padding:12px 20px; font-size:15px; border:1px solid #ffffff91; border-radius:30px; background:#15161b60 }
+  .intro { flex:1; display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; padding-top:clamp(25px,3.1vw,58px); padding-bottom:0; width:59%; position:relative; padding-right:0 }
+  .eyebrow { font-size:clamp(11px,.95vw,14px); letter-spacing:.16em; gap:14px }
+  .eyebrow::before { width:34px }
+  h1 { font-size:clamp(50px,5.45vw,86px); margin:24px 0 22px; line-height:1.015; letter-spacing:-.059em }
+  h1 em { font-size:1.28em }
+  .intro p { font-size:clamp(20px,1.74vw,25px); max-width:min(36vw,475px); line-height:1.38 }
+  .dock { display:none }
+  .desktop-cta { display:inline-flex }
+  .intro .button { margin-top:30px; min-height:60px; padding:0 26px }
+  .rating { margin:0; padding:25px 0 27px 26px; gap:12px }
+  .trail { margin-left:28px; border-left:2px solid var(--teal); padding-bottom:clamp(0px,1.3vw,28px); position:relative }
+  .night { position:absolute; inset:0 0 0 auto; margin:0; width:min(51%,850px); height:auto; overflow:hidden }
+  .night img { width:100%; left:auto; right:0; object-position:75% 59% }
+  .night::after { background:linear-gradient(90deg,var(--ink) 0%,rgba(21,22,27,.88) 9%,rgba(21,22,27,.36) 23%,transparent 45%),linear-gradient(#101116c9,rgba(16,17,22,.59) 11%,transparent 26%,transparent 79%,#1314186b) }
+  .start { left:calc(var(--edge) + 28px); position:relative; width:calc(50% - var(--edge) - 27px); height:clamp(72px,6.6vw,108px); background:none }
+  .start::before,.start::after { content:""; position:absolute; width:50%; height:50%; border:solid var(--teal); border-width:0 0 2px 2px; border-radius:0 0 0 32px; box-sizing:border-box }
+  .start::after { right:0; bottom:0; height:calc(50% + 2px); border-width:2px 2px 0 0; border-radius:0 32px 0 0 }
+  .down { top:calc(50% - 1px); left:50%; z-index:1; width:42px; height:42px }
+  .journey { padding:82px 0 100px }
+  .journey h2 { width:fit-content; margin:0 auto; text-align:center; padding:22px 32px; background:var(--paper); font-size:clamp(46px,4.65vw,74px) }
+  .journey h2 em { display:inline; margin-left:.06em; font-size:1.1em }
+  .step,.reviews,.contact { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:calc(var(--gap)*2); align-items:center }
+  .step,.reviews,.arrival { padding-inline:var(--edge) }
+  .step { margin:clamp(70px,7vw,118px) 0 0 }
+  .cross,.consult .cross { top:50%; transform:translate(-50%,-50%); width:48px; height:48px; box-shadow:0 0 0 10px var(--paper) }
+  .copy { grid-column:2; grid-row:1; max-width:425px }
+  .step figure,.step .number { grid-column:1; grid-row:1; margin:0; justify-self:end }
+  .step.right .copy { grid-column:1; justify-self:end }
+  .step.right figure { grid-column:2; justify-self:start }
+  .door figure,.dentist figure { width: min(100%,365px) }
+  .waiting figure { width:100%; gap:12px }
+  .lab figure { width:min(100%,410px) }
+  .label { font-size:13px; margin-bottom:17px }
+  h3 { font-size:clamp(36px,3.5vw,55px) }
+  .step p { margin-top:20px; line-height:1.45 }
+  .step .number { font-size:clamp(144px,14.4vw,226px); margin-right:.13em }
+  .first { margin-top:60px }
+  .consult { padding-block:80px }
+  .consult .cross { box-shadow:0 0 0 10px var(--deep) }
+  .consult p { margin:0; font-size:clamp(26px,2.5vw,37px); line-height:1.3 }
+  .consult .copy { justify-self:end; width:100% }
+  .reviews { padding-block:100px }
+  .reviews h2 { max-width:390px }
+  .score { flex-wrap:wrap; gap:19px }
+  .score strong { font-size:clamp(102px,10.2vw,150px) }
+  .score .stars { font-size:clamp(18px,1.7vw,26px) }
+  blockquote { margin-top:0; font-size:clamp(29px,3vw,46px); line-height:1.19 }
+  cite { margin-top:30px }
+  .arrival { padding-block:160px 94px }
+  .arrival::before { height:70px }
+  .plate { top:56px; left:50%; font-size:40px; padding:11px 26px; transform:translateX(-50%) rotate(-4deg) }
+  .arrival h2 { font-size:clamp(50px,5vw,80px); margin:0 }
+  .arrival h2 em { display:block; margin-top:.1em }
+  .info { margin-bottom:16px }
+  .actions { gap:12px }
+  .actions .button { font-size:16px; padding:0 19px; gap:8px }
+  .actions .desktop-cta { color:var(--deep); background:white }
+  .footer { flex-direction:row; text-align:left; padding-block:42px }
+  .footer p { font-size:18px; max-width:310px }
+}
+@media (min-width:900px) and (max-height:740px) {
+  .hero { min-height:655px }
+  .header { padding-block:21px }
+  .intro { padding-top:25px }
+  h1 { font-size:min(5.45vw,68px); margin-block:16px }
+  .intro .button { margin-top:22px }
+  .trail { padding-bottom:0 }
+  .start { height:66px }
+  .night { width:min(50%,660px) }
+  .night img { object-position:75% 61% }
+}
+@media (min-width:900px) and (max-height:635px) {
+  .hero { min-height:585px }
+  .intro { padding-top:14px }
+  .header { padding-block:15px }
+  h1 { font-size:min(5.45vw,58px); margin-block:12px }
+  .intro p { font-size:19px }
+  .intro .button { min-height:54px; margin-top:16px }
+  .rating { padding-block:18px }
+  .start { height:56px }
+}
+@media (hover:hover) {
+  nav a:hover,.rating:hover,.instagram:hover { color:var(--bright) }
+  .button:hover { background:#006666; transform:translateY(-2px) }
+  .route:hover,.actions .desktop-cta:hover { background:#cff6ef; color:#06484a }
+  .down:hover { background:var(--deep); color:white }
+}
+@media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth } }
+@media (prefers-reduced-motion:reduce) { * { transition:none!important } }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="logo-cut" clipPathUnits="objectBoundingBox">
+      <path d="M.44 .191H.59Q.651 .191 .651 .26V.35Q.651 .369 .674 .369H.763Q.832 .369 .832 .44V.58Q.832 .65 .762 .65H.676Q.651 .65 .651 .676V.776Q.651 .845 .582 .845H.445Q.375 .845 .375 .776V.678Q.375 .65 .349 .65H.26Q.192 .65 .192 .58V.444Q.192 .37 .261 .37H.354Q.375 .37 .375 .349V.261Q.375 .191 .44 .191Z"/>
+    </clipPath>
+    <symbol id="cross" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M18 1h12q4 0 4 4v9h9q4 0 4 4v12q0 4-4 4h-9v9q0 4-4 4H18q-4 0-4-4v-9H5q-4 0-4-4V18q0-4 4-4h9V5q0-4 4-4Z"/>
+      <g fill="var(--paper)"><path d="M13.5 33.5 21 14h6l7.5 19.5H29l-1-3H19.8l-1 3Z"/><circle cx="24" cy="11.6" r="1.6"/></g>
+      <path stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" d="M23.2 17v5m-1.4-1.4h2.8m-3.5 4h5m-2.7-5a4.2 4.2 0 0 1 .2 8.4M20 28h8"/>
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path fill-rule="evenodd" d="M12.1.9A11 11 0 0 0 2.5 17.3L1 23l5.8-1.5A11.05 11.05 0 1 0 12.1.9Zm0 1.95a9.1 9.1 0 1 1-4.6 16.96l-.34-.2-3.44.9.92-3.35-.22-.35A9.1 9.1 0 0 1 12.1 2.85ZM8.03 6.99c.24-.25.49-.29.75-.29h.58c.21 0 .43.02.63.49l1.03 2.43c.1.24.09.44-.04.65-.19.34-.57.79-.84 1.07-.19.21-.22.38-.08.61a8.45 8.45 0 0 0 4.08 3.51c.29.12.47.1.65-.12l1.13-1.34c.2-.24.42-.27.72-.15l2.25 1.08c.35.17.52.26.54.45.06.48-.15 1.51-.5 1.95-.49.6-1.66 1.15-2.56 1.11-1.2-.04-3.45-.92-4.67-1.75-2.14-1.47-3.61-3.31-4.43-4.86-.95-1.83-.63-3.55.76-4.84Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <path id="star" d="m9 1 2.4 5.1 5.6.7-4.1 4 .99 5.7L9 13.78 4 16.5l1-5.7-4-4 5.55-.7Z"/>
+    <symbol id="stars" viewBox="0 0 98 18">
+      <use href="#star"/><use href="#star" x="20"/><use href="#star" x="40"/><use href="#star" x="60"/><use href="#star" x="80"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="preview" id="inicio">Prévia criada por IAcuca para apresentação. Não é o site oficial.</div>
+<main>
+  <section class="hero" aria-labelledby="chamada">
+    <header class="header">
+      <a href="#inicio" class="brand" aria-label="Clínica Dr. Aparecido Oliveira">
+        <img src="img/00-logo.jpg" alt="" width="150" height="150">
+        <span>Clínica Dr. Aparecido<b aria-hidden="true"><span>O</span><span>L</span><span>I</span><span>V</span><span>E</span><span>I</span><span>R</span><span>A</span></b></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#visita">A visita</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a class="location" href="#chegada"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Como chegar</a>
+      </nav>
+    </header>
+    <div class="intro">
+      <div class="eyebrow">Médica · Odontológica · Laboratório</div>
+      <h1 id="chamada">Médico, dentista<br>e exame.<br>Tudo no <em>160.</em></h1>
+      <p>Na João Fernandes da Gama, no Centro de Ribeira do Pombal. Cuidando de você desde 2020.</p>
+      <a class="button desktop-cta" href="https://wa.me/5575999903399?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20na%20cl%C3%ADnica." target="_blank" rel="noopener">
+        <svg class="whatsapp" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp<svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <div class="trail">
+        <a class="rating" href="#avaliacoes"><svg class="stars" aria-hidden="true"><use href="#stars"/></svg><span><strong>5,0</strong> no Google · 30 avaliações</span></a>
+      </div>
+    </div>
+    <figure class="night">
+      <img src="img/02-fachada-noite.jpg" alt="Fachada iluminada da Clínica Dr. Aparecido Oliveira à noite, com a recepção à vista pela porta de vidro." width="1290" height="1866" fetchpriority="high">
+    </figure>
+    <div class="start">
+      <a href="#visita" class="down" aria-label="Seguir para a primeira parada"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+  </section>
+  <section id="visita" class="journey" aria-labelledby="roteiro">
+    <h2 id="roteiro">Sua visita, <em>parada por parada</em></h2>
+    <article class="step first">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="number" aria-hidden="true">01</div>
+      <div class="copy">
+        <div class="label">Parada 01</div>
+        <h3>Antes de sair de casa</h3>
+        <p>Chame no WhatsApp <a href="https://wa.me/5575999903399?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20na%20cl%C3%ADnica." target="_blank" rel="noopener">(75) 99990-3399</a> e diga o que precisa: consulta, dentista ou exame.</p>
+      </div>
+    </article>
+    <article class="step door right">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="copy">
+        <div class="label">Parada 02</div>
+        <h3>A porta</h3>
+        <p>Procure a cruz verde na fachada. É o número 160 da Rua João Fernandes da Gama.</p>
+      </div>
+      <figure><img src="img/01-fachada-dia.jpg" alt="Cruz verde e letreiro da clínica sobre a porta de entrada, vistos de dia." width="719" height="1280"></figure>
+    </article>
+    <article class="step waiting">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="copy">
+        <div class="label">Parada 03</div>
+        <h3>A espera</h3>
+        <p>Recepção e poltronas logo na entrada.</p>
+      </div>
+      <figure>
+        <img src="img/03-sala-de-espera.jpg" alt="Poltronas e quadros na sala de espera, ao lado do consultório." width="1536" height="2048">
+        <img src="img/04-sala-de-espera-entrada.jpg" alt="Fileira de poltronas ao lado da porta de vidro." width="719" height="1280">
+      </figure>
+    </article>
+    <article class="step consult right">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="copy">
+        <div class="label">Parada 04</div>
+        <h3>No consultório</h3>
+      </div>
+      <p>Clínico geral, fisioterapia, nutrição, ultrassonografia e cirurgiã oncológica.</p>
+    </article>
+    <article class="step dentist">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="copy">
+        <div class="label">Parada 05</div>
+        <h3>Na cadeira do dentista</h3>
+        <p>Odontologia com ortodontia, próteses e odontopediatria.</p>
+      </div>
+      <figure><img src="img/05-dentista.jpg" alt="Dentista de máscara e óculos sob o refletor do consultório odontológico." width="640" height="720"></figure>
+    </article>
+    <article class="step lab right">
+      <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+      <div class="copy">
+        <div class="label">Parada 06</div>
+        <h3>No laboratório</h3>
+        <p>Exames laboratoriais de análises clínicas, incluindo exame toxicológico.</p>
+      </div>
+      <figure><img src="img/06-laboratorio-tubos.jpg" alt="Mãos com luvas segurando dois tubos de coleta no laboratório." width="1080" height="1140"></figure>
+    </article>
+  </section>
+  <section id="avaliacoes" class="reviews" aria-labelledby="prova">
+    <div>
+      <h2 id="prova">Quem já fez o caminho</h2>
+      <div class="score"><strong>5,0</strong><svg class="stars" aria-hidden="true"><use href="#stars"/></svg></div>
+      <p>30 avaliações no Google.</p>
+    </div>
+    <blockquote>“Preço justo, atendimento maravilhoso e dentistas ESPETACULARES.”<cite>Emily D., no Google</cite></blockquote>
+  </section>
+  <section id="chegada" class="arrival" aria-labelledby="fim">
+    <span class="plate" aria-hidden="true">160</span>
+    <div class="contact">
+      <h2 id="fim">A linha termina <em>no 160.</em></h2>
+      <div>
+        <address class="info"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span>R. João Fernandes da Gama, 160, Centro, Ribeira do Pombal, BA.</span></address>
+        <p class="info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg><span>Segunda a sexta, das 6h30 às 17h.<br>Sábado, das 7h às 11h.</span></p>
+        <div class="actions">
+          <a class="button desktop-cta" href="https://wa.me/5575999903399?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20na%20cl%C3%ADnica." target="_blank" rel="noopener"><svg class="whatsapp" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+          <a class="button route" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dr.%20Aparecido%20Oliveira%20Ribeira%20do%20Pombal" target="_blank" rel="noopener">Traçar rota<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="footer">
+    <a href="#inicio" class="brand" aria-label="Clínica Dr. Aparecido Oliveira, voltar ao início">
+      <img src="img/00-logo.jpg" alt="" width="150" height="150">
+      <span>Clínica Dr. Aparecido<b aria-hidden="true"><span>O</span><span>L</span><span>I</span><span>V</span><span>E</span><span>I</span><span>R</span><span>A</span></b></span>
+    </a>
+    <p>Consultório médico, odontológico e laboratório de análises clínicas</p>
+    <a class="instagram" href="https://www.instagram.com/clinicadraparecido/" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.7" cy="6.4" r=".5"/></svg>@clinicadraparecido
+    </a>
+  </div>
+  <div class="preview">Prévia criada por IAcuca para apresentação. Não é o site oficial.</div>
+</footer>
+<div class="dock">
+  <a class="button" href="https://wa.me/5575999903399?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20na%20cl%C3%ADnica." target="_blank" rel="noopener">
+    <svg class="whatsapp" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp<svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg>
+  </a>
+</div>
+<script>
+  // Reserva também o espaço extra usado pelo botão se o texto for ampliado.
+  const dock = document.querySelector('.dock');
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--dock', dock.offsetHeight + 'px');
+    }).observe(dock);
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#151726">
+  <title>Femmelis Clínica da Mulher | Ribeira do Pombal, BA</title>
+  <meta name="description" content="Conheça a Femmelis Clínica da Mulher em Ribeira do Pombal, BA. Veja as especialidades, os horários e como agendar sua consulta pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+  <style>
+    :root {
+      --night:#151726; --sand:#f3eae2; --cream:#fff9f1; --gold:#e6c18b;
+      --brass:#b8934e; --green:#123f36; --clay:#a36a56; --wood:#6e3b22;
+      --serif:"Bodoni Moda","Bodoni 72","Times New Roman",serif;
+      --gutter:clamp(22px,6.25vw,120px);
+      --space:clamp(64px,8vw,132px);
+      --dock:calc(79px + env(safe-area-inset-bottom,0px));
+    }
+    * { box-sizing:border-box }
+    html { scroll-padding-bottom:var(--dock); background:var(--night) }
+    body { margin:0; font:400 1rem/1.55 Figtree,Arial,sans-serif; color:var(--night); padding-bottom:var(--dock) }
+    h1,h2,p,ul,ol,figure,blockquote { margin:0 }
+    a { text-decoration:none; color:inherit }
+    a,button,summary { -webkit-tap-highlight-color:transparent; touch-action:manipulation }
+    :focus-visible { outline:3px solid currentColor; outline-offset:5px }
+    img,svg { display:block }
+    svg { flex:none; width:1.3em; height:1.3em; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round; fill:none }
+    .definitions { position:absolute; width:0; height:0 }
+    .preview { background:#f3eae2; color:#392c2b; text-align:center; font-size:13px; line-height:1.35; padding:7px 14px; font-weight:500 }
+    .preview span { display:inline-block }
+    .wrap { width:calc(100% - 2 * var(--gutter)); max-width:1540px; margin-inline:auto }
+    .dark { color:var(--cream); background:var(--night) }
+    .flower { width:100%; height:auto; aspect-ratio:200/166; stroke-width:2.7; color:var(--gold) }
+    .watermark { position:absolute; pointer-events:none; stroke-width:.52 }
+    .brand { display:inline-flex; align-items:center; gap:10px; text-align:center; width:fit-content; line-height:1; color:var(--cream) }
+    .brand .flower { width:48px }
+    .brand b { font:400 23px/1.12 var(--serif); letter-spacing:.105em; display:block }
+    .brand small { display:block; margin-top:5px; font-size:8.8px; font-weight:500; letter-spacing:.25em }
+    .kicker { display:flex; align-items:center; gap:12px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; font-size:11px; line-height:1.5 }
+    .kicker::before { content:""; width:34px; height:8px; flex:none; background:currentColor; clip-path:polygon(0 43%,calc(100% - 7px) 43%,calc(100% - 4px) 0,100% 50%,calc(100% - 4px) 100%,calc(100% - 7px) 57%,0 57%) }
+    h1,h2,blockquote { font:400 clamp(44px,10vw,82px)/1.1 var(--serif); letter-spacing:-.023em; word-spacing:.035em }
+    h1 em,h2 em { font-weight:400 }
+    .action { display:inline-flex; align-items:center; justify-content:center; gap:11px; padding:0 25px; min-height:56px; background:var(--gold); border:1px solid transparent; color:var(--night); font-weight:600; font-size:16px; border-radius:50px; line-height:1.3; white-space:nowrap }
+    .action svg { width:22px; height:22px }
+    .action .arrow { margin-left:14px; width:18px; height:18px }
+    .action:hover { background:var(--cream) }
+    .dock { position:fixed; z-index:5; inset:auto 0 0; padding:10px var(--gutter) calc(12px + env(safe-area-inset-bottom,0px)); background:var(--night); border-top:1px solid #ffffff21 }
+    .dock a { width:100% }
+    main .booking { display:none }
+    .round { display:flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:50%; border:1px solid #e6c18b99; color:var(--gold) }
+    .round:hover { background:var(--gold); color:var(--night) }
+    .hero,.services,.visit,.portrait { position:relative; isolation:isolate; overflow:clip }
+    .hero { display:flex; flex-direction:column; min-height:clamp(665px,calc(100svh - var(--dock) - 49px),790px) }
+    .hero-art { position:absolute; inset:auto 0 0; height:min(114vw,calc(100% - 105px - 41vw),510px); z-index:-2 }
+    .hero-art img { width:100%; height:100%; object-fit:cover; object-position:50% 23% }
+    .hero-art::before,.hero-art::after { content:""; position:absolute; inset:0 }
+    .hero-art::before { background:linear-gradient(180deg,var(--night),rgba(21,23,38,.9) 6%,transparent 32%,transparent 57%,rgba(21,23,38,.75) 81%,var(--night) 99%) }
+    .hero-art::after { background:linear-gradient(90deg,transparent 65%,var(--night) 82%,var(--night)); mask-image:linear-gradient(transparent 41%,black 54%); -webkit-mask-image:linear-gradient(transparent 41%,black 54%) }
+    .hero .watermark { width:99%; top:75px; right:-49%; opacity:.17; z-index:-1 }
+    .top { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #e6c18b45; min-height:79px; position:relative; z-index:2 }
+    .nav { display:none }
+    summary { display:flex; cursor:pointer; width:44px; height:44px; align-items:center; justify-content:center; margin-right:-8px; color:var(--gold) }
+    summary::-webkit-details-marker { display:none }
+    summary svg { width:29px; height:29px; stroke-width:1.25 }
+    details[open] .bars,details:not([open]) .close { display:none }
+    details nav { position:absolute; top:100%; left:calc(-1 * var(--gutter)); right:calc(-1 * var(--gutter)); padding:9px var(--gutter) 22px; background:var(--night); box-shadow:0 18px 25px #10101c35 }
+    details nav a { display:block; padding:13px 0; border-top:1px solid #e6c18b42 }
+    .hero-copy { padding-top:36px; padding-bottom:clamp(245px,68vw,318px) }
+    .hero .kicker { color:var(--gold); font-size:clamp(9px,2.58vw,12px); letter-spacing:.135em; gap:10px }
+    .hero .kicker::before { width:clamp(22px,7vw,44px) }
+    h1 { color:var(--cream); font-size:clamp(39px,12.65vw,69px); line-height:1.07; margin:16px 0 0 }
+    h1 span { display:block; white-space:nowrap }
+    h1 em { color:var(--gold); font-size:1.16em; line-height:.98 }
+    .hero-base { display:flex; align-items:center; justify-content:space-between; margin-top:auto; padding:15px 0 22px }
+    .caption { display:flex; flex-direction:column; gap:6px; font-size:14px; line-height:1.45; font-weight:500 }
+    .caption span { display:flex; align-items:center; gap:8px }
+    .caption svg { color:var(--gold); width:17px; height:17px }
+    .caption b { font-weight:600 }
+    .star { fill:currentColor; stroke:none }
+    .down { display:flex; align-items:center; gap:14px }
+    .down .label { display:none }
+    .down:hover .round { background:var(--gold); color:var(--night) }
+    .inside { background:var(--sand); padding-block:var(--space) 38px }
+    .intro { display:grid; gap:18px; margin-bottom:32px }
+    .inside .kicker { color:var(--wood); margin-bottom:18px }
+    .inside h2 { font-size:clamp(38px,10.5vw,80px) }
+    .inside em { color:var(--clay) }
+    .intro p:last-child,.portrait p:not(.kicker),.note,.info { font-size:clamp(17px,1.48vw,22px); line-height:1.55 }
+    .intro > p { max-width:36ch; color:#51433f }
+    .room { margin-left:max(var(--gutter),calc(50% - 770px)) }
+    .room img { width:100%; height:clamp(290px,81vw,465px); object-fit:cover; object-position:45% 48% }
+    figcaption { display:flex; gap:14px; align-items:center; color:var(--wood); font-size:14px; padding-top:16px; margin-right:var(--gutter) }
+    figcaption::before { content:""; width:18px; height:19px; background:repeating-linear-gradient(90deg,var(--brass) 0 1px,transparent 1px 4px) }
+    figcaption::after { content:""; flex:1; height:1px; background:#b8934e73 }
+    .doctor { background:#b37560 }
+    .portrait-copy { padding-top:var(--space); position:relative; z-index:1 }
+    .portrait .kicker { margin-bottom:20px }
+    .doctor h2 { color:var(--cream); font-size:clamp(52px,13vw,100px) }
+    .doctor h2 em { display:block }
+    .doctor p:not(.kicker) { margin-top:15px; font-weight:500 }
+    .portrait figure { position:relative; margin-top:22px; height:clamp(345px,104vw,520px) }
+    .portrait img { object-fit:cover; width:100%; height:100%; object-position:80% top }
+    .doctor figure { width:110%; margin-left:-10% }
+    .doctor figure::after,.review figure::after { position:absolute; content:""; inset:0; background:linear-gradient(#b37560,transparent 6%) }
+    .services { background:var(--green); padding-block:var(--space); color:var(--sand) }
+    .services .watermark { top:-2%; right:-40%; width:100%; opacity:.16; z-index:-1 }
+    .services .kicker,.services em,.visit .kicker,.visit em { color:var(--gold) }
+    .services h2,.visit h2 { margin:22px 0 38px }
+    .service-grid { counter-reset:spec }
+    .index { list-style:none; padding:0; display:grid }
+    .index li { counter-increment:spec; border-top:1px solid #b8934e99; display:flex; align-items:baseline; gap:20px; padding:14px 0; font:400 clamp(22px,5.7vw,36px)/1.25 var(--serif); letter-spacing:-.012em }
+    .index li::before { content:counter(spec,decimal-leading-zero); min-width:23px; font:500 13px/1 Figtree,Arial,sans-serif; letter-spacing:.08em; color:var(--gold) }
+    .note { margin-top:28px; max-width:42ch; color:#e8ddcf }
+    .note a { text-decoration:underline; text-underline-offset:.22em; text-decoration-color:var(--gold) }
+    .review { background:#cdcccb; color:var(--green) }
+    .rating { display:flex; align-items:center; gap:24px; margin:23px 0 30px }
+    .rating h2 { font-size:clamp(74px,19vw,142px); letter-spacing:-.045em; font-variant-numeric:lining-nums; line-height:1.12 }
+    .stars { display:flex; gap:3px; color:#865039; margin-bottom:6px }
+    .stars svg { width:19px; height:19px }
+    .rating div { font-weight:500; line-height:1.32 }
+    blockquote { font-size:clamp(29px,7.1vw,47px); line-height:1.25; letter-spacing:-.015em; max-width:22ch }
+    cite { display:block; font-style:normal; margin-top:20px; font-size:16px }
+    .review figure { height:clamp(320px,95vw,490px); margin-top:32px; overflow:clip }
+    .review img { height:104%; position:relative; top:-4%; object-position:75% top }
+    .review figure::after { background:linear-gradient(#cdcccb,transparent 6%) }
+    .visit { padding-top:var(--space) }
+    .visit .watermark { width:99%; bottom:-5%; right:-40%; opacity:.12; z-index:-1 }
+    .info { display:grid; gap:24px; margin-bottom:32px }
+    .info p,.info address { display:flex; gap:14px; font-style:normal }
+    .info svg { color:var(--gold); margin-top:.14em }
+    .route { background:none; color:var(--cream); border-color:var(--gold) }
+    .route:hover { color:var(--night) }
+    .visit-actions { display:flex; flex-wrap:wrap; gap:14px }
+    footer { display:flex; align-items:center; gap:24px; flex-wrap:wrap; justify-content:space-between; margin-top:var(--space); padding:32px 0; border-top:1px solid #e6c18b55 }
+    footer .brand { width:100% }
+    .social { display:inline-flex; align-items:center; gap:10px }
+    .social svg { color:var(--gold) }
+    .social:hover,.nav a:hover,.note a:hover { color:var(--gold) }
+    .up svg { transform:rotate(180deg) }
+    @media(max-width:359px) {
+      .hero .kicker { gap:7px; letter-spacing:.08em }
+      .action { padding-inline:15px }
+      .caption { font-size:13px }
+    }
+    @media(min-width:600px) and (max-width:799px) {
+      .hero-art { left:22%; height:560px; mask-image:linear-gradient(90deg,transparent,#000 38%); -webkit-mask-image:linear-gradient(90deg,transparent,#000 38%) }
+      .hero-copy { padding-bottom:205px }
+      .hero-art img { object-position:50% 14% }
+      .hero-art::before { background:linear-gradient(180deg,var(--night),transparent 33%,transparent 65%,var(--night) 100%) }
+      .hero .watermark { left:-50%; top:26%; opacity:.1 }
+      .index { grid-template-columns:1fr 1.1fr; column-gap:30px }
+      .index li { font-size:22px; gap:8px }
+      .portrait figure { max-width:560px; margin-inline:auto }
+      .doctor figure { margin-right:0 }
+      .review figure { margin-right:0; mask-image:linear-gradient(90deg,transparent,black 12%) }
+    }
+    @media(min-width:800px) {
+      :root { --dock:0px }
+      .dock,details { display:none }
+      main .booking { display:inline-flex }
+      .preview { padding-block:8px }
+      .hero { min-height:clamp(660px,58vw,905px) }
+      .top { min-height:clamp(96px,8.5vw,140px) }
+      .brand { gap:14px }
+      .brand .flower { width:clamp(52px,4.9vw,77px) }
+      .brand b { font-size:clamp(25px,2.28vw,36px) }
+      .brand small { font-size:clamp(9px,.79vw,13px) }
+      .nav { display:flex; gap:clamp(22px,3.1vw,58px); align-items:center; font-weight:500; font-size:16px }
+      .nav a { padding-block:12px }
+      .nav svg { width:21px; height:21px }
+      .hero-art { height:auto; top:0; left:45% }
+      .hero-art img { object-position:50% 8% }
+      .hero-art::before { background:linear-gradient(90deg,var(--night),rgba(21,23,38,.8) 6%,rgba(21,23,38,.24) 23%,transparent 40%),linear-gradient(180deg,var(--night),rgba(21,23,38,.81) 12%,transparent 26%,transparent 70%,rgba(21,23,38,.65) 89%,var(--night) 100%) }
+      .hero-art::after { background:linear-gradient(90deg,transparent 63%,var(--night) 82%,var(--night) 100%); mask-image:linear-gradient(transparent 37%,black 53%); -webkit-mask-image:linear-gradient(transparent 37%,black 53%) }
+      .hero .watermark { right:auto; top:auto; bottom:-20%; left:-22%; width:58%; opacity:.115; stroke-width:.42 }
+      .hero-copy { padding-block:clamp(46px,5.3vw,92px) clamp(40px,4.4vw,86px); margin-block:auto }
+      .hero .kicker,.kicker { font-size:clamp(11px,.94vw,14px); gap:15px; letter-spacing:.17em }
+      h1 { font-size:clamp(54px,6.65vw,111px); line-height:1.025; margin:24px 0 36px }
+      .hero-base { margin-top:0; padding:0 0 clamp(30px,3.2vw,54px) }
+      .caption { flex-direction:row; gap:0; font-size:15px }
+      .caption span + span { margin-left:21px; padding-left:21px; border-left:1px solid #e6c18b73 }
+      .down .label { display:block; font-size:14px; font-weight:500 }
+      .inside { padding-bottom:clamp(45px,5.5vw,94px) }
+      .intro { grid-template-columns:1.52fr 1fr; align-items:end; gap:4vw; margin-bottom:clamp(40px,4.5vw,84px) }
+      .intro > p { padding-bottom:5px; max-width:35ch }
+      h2,.inside h2 { font-size:clamp(48px,5.5vw,92px) }
+      .room img { height:clamp(395px,40.5vw,690px); object-position:center 54% }
+      .portrait { display:flex; align-items:center; min-height:clamp(530px,47.5vw,800px) }
+      .portrait-copy { padding-block:75px }
+      .portrait figure { position:absolute; margin:0; inset:0 0 0 auto; height:auto; width:54%; z-index:-1 }
+      .portrait img { object-position:60% 5% }
+      .doctor figure::after { background:linear-gradient(90deg,#b37560,transparent 23%) }
+      .doctor h2 { font-size:clamp(62px,6.65vw,113px); line-height:1.04 }
+      .doctor p:not(.kicker) { margin:24px 0 34px }
+      .doctor .booking { background:var(--night); color:var(--cream) }
+      .doctor .booking:hover { background:var(--cream); color:var(--night) }
+      .services .watermark { top:-11%; right:-7%; width:49%; opacity:.18 }
+      .services h2 { margin:26px 0 64px }
+      .index li { padding:clamp(16px,1.6vw,26px) 0; gap:26px; font-size:clamp(24px,2.42vw,40px) }
+      .note { margin-top:0; align-self:center; border-top:1px solid #b8934e99; font-size:clamp(16px,1.23vw,20px); max-width:none; padding-top:18px }
+      .service-grid { display:grid; grid-template-columns:1.15fr 1fr; column-gap:8vw; grid-template-rows:repeat(5,auto); grid-auto-flow:column }
+      .index { display:contents }
+      .review figure { inset:0 auto 0 0; width:48% }
+      .review figure::after { background:linear-gradient(270deg,#cdcccb,transparent 17%),linear-gradient(#cdcccb,transparent 4%) }
+      .review .portrait-copy { padding-left:46% }
+      .rating { gap:32px; margin:25px 0 42px }
+      .rating h2 { font-size:clamp(94px,9.4vw,168px) }
+      .rating div { font-size:clamp(17px,1.45vw,24px) }
+      blockquote { font-size:clamp(32px,3.02vw,54px) }
+      .visit-grid { display:grid; grid-template-columns:1.1fr 1fr; gap:32px; align-items:center }
+      .visit h2 { margin-bottom:0; font-size:clamp(54px,6.2vw,101px) }
+      .visit .watermark { width:53%; right:-18%; bottom:-38% }
+      .visit-actions .action { padding-inline:19px }
+      .visit-actions .arrow { margin-left:2px }
+      footer { gap:45px; padding:38px 0 }
+      footer .brand { width:auto; margin-right:auto }
+    }
+    @media(min-width:1600px) {
+      .hero-art img { object-position:50% 8% }
+      .hero-art { max-width:1060px; right:auto; width:55% }
+      .hero-art::after { background:linear-gradient(90deg,transparent 62%,var(--night) 82%); mask-image:linear-gradient(transparent 34%,black 47%) }
+      .hero-art { mask-image:linear-gradient(90deg,black 91%,transparent) }
+      .portrait figure { max-width:960px }
+      .doctor figure { right:max(0px,50% - 960px); mask-image:linear-gradient(90deg,black 95%,transparent) }
+      .review figure { left:max(0px,50% - 960px); mask-image:linear-gradient(90deg,transparent,black 8%) }
+    }
+    @media(min-width:800px) and (max-height:760px) {
+      .hero { min-height:clamp(600px,calc(100svh - 34px),726px) }
+      .top { min-height:92px }
+      h1 { font-size:clamp(54px,6.65vw,82px); margin:18px 0 28px }
+      .hero-copy { padding-block:32px }
+      .hero-base { padding-bottom:28px }
+    }
+    @media(min-width:800px) and (max-height:600px) {
+      .hero { min-height:520px }
+      .top { min-height:80px }
+      h1 { font-size:clamp(48px,6vw,65px) }
+      .hero-copy { padding-block:20px }
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      html { scroll-behavior:smooth }
+      .action,.round,.nav a,.social { transition:color .2s,background-color .2s }
+      .arrow { transition:transform .2s }
+      .action:hover .arrow { transform:translate(2px,-2px) }
+    }
+  </style>
+</head>
+<body id="inicio">
+  <svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="petala">
+        <path d="M100 39Q92 22 76 5C67 31 69 52 93 67Q59 62 57 19Q84 20 100 45M100 118C96 98 88 90 76 81"/>
+        <path d="M59 32C22 12 -13 56 12 89M16 76C3 46 39 30 54 50C65 65 54 86 81 110Q94 121 94 151M94 151C90 113 53 128 35 88C37 120 66 117 83 134C96 146 83 160 100 160"/>
+      </g>
+      <symbol id="flor" viewBox="0 0 200 166">
+        <use href="#petala"/><use href="#petala" transform="translate(200) scale(-1 1)"/>
+        <path d="M100 19Q91 27 88 40L100 56L112 40Q109 27 100 19Z"/>
+        <path d="M100 72L105 81L100 90L95 81Z" stroke="none" fill="currentColor"/>
+      </symbol>
+      <symbol id="whatsapp" viewBox="0 0 24 24">
+        <path d="M21.8 11.9A9.8 9.8 0 0 1 7.3 20.5L2 22l1.45-5.18A9.8 9.8 0 1 1 21.8 11.9Z"/>
+        <path stroke="none" fill="currentColor" d="M8.22 6.7c.32 0 .57-.03.78.46l1.04 2.38c.13.32-.06.59-.3.9l-.7.8c-.17.2-.14.39-.01.62.87 1.46 1.99 2.31 3.46 2.98.31.14.51.13.71-.11l1.04-1.27c.22-.26.45-.29.75-.15l2.26 1.07c.33.16.51.23.49.54-.02.63-.28 1.58-.94 2.04-.84.6-1.86.87-3.35.4-2.48-.78-4.55-2.33-6.27-4.71-1.39-1.92-1.8-4.11-.19-5.6.32-.3.66-.35 1.23-.35Z"/>
+      </symbol>
+      <symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.7" cy="6.3" r=".65" fill="currentColor"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><path d="M12 6v6l4 2.5"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.38 6.94L23 9.05l-5.5 5.4L18.8 22 12 18.43 5.2 22l1.3-7.55L1 9.05l7.62-1.11Z"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    </defs>
+  </svg>
+  <div class="preview">Prévia criada por IAcuca para apresentação. <span>Não é o site oficial.</span></div>
+  <main>
+    <section class="hero dark" aria-labelledby="capa">
+      <div class="hero-art"><img src="img/01-fachada-recorte.jpg" alt="Fachada da Femmelis à noite, com a flor iluminada sobre a porta de vidro do número 22." width="610" height="840" fetchpriority="high"></div>
+      <svg class="flower watermark" aria-hidden="true"><use href="#flor"/></svg>
+      <header class="top wrap">
+        <a class="brand" href="#inicio" aria-label="Femmelis Clínica da Mulher, início">
+          <svg class="flower" aria-hidden="true"><use href="#flor"/></svg>
+          <span><b>FEMMELIS</b><small>CLÍNICA DA MULHER</small></span>
+        </a>
+        <nav class="nav" aria-label="Principal">
+          <a href="#clinica">A clínica</a><a href="#dra-malu">Dra. Malu</a><a href="#especialidades">Especialidades</a><a href="#visite">Localização</a>
+          <a href="https://www.instagram.com/femmelis_/" target="_blank" rel="noopener" aria-label="Instagram da Femmelis"><svg aria-hidden="true"><use href="#ig"/></svg></a>
+        </nav>
+        <details>
+          <summary aria-label="Menu de navegação">
+            <svg class="bars" viewBox="0 0 28 24" aria-hidden="true"><path d="M2 7h24M9 16h17"/></svg>
+            <svg class="close" viewBox="0 0 28 24" aria-hidden="true"><path d="m6 4 16 16M6 20 22 4"/></svg>
+          </summary>
+          <nav aria-label="Navegação móvel">
+            <a href="#clinica">A clínica</a><a href="#dra-malu">Dra. Malu</a><a href="#especialidades">Especialidades</a><a href="#avaliacoes">Quem já veio</a><a href="#visite">Localização</a>
+          </nav>
+        </details>
+      </header>
+      <div class="hero-copy wrap">
+        <p class="kicker">Clínica da Mulher · Ribeira do Pombal</p>
+        <h1 id="capa"><span>Uma casa para</span><span>todas as suas</span><em>fases.</em></h1>
+        <a class="action booking" href="https://wa.me/5575998817969?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Agendar consulta<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="hero-base wrap">
+        <div class="caption">
+          <span><svg aria-hidden="true"><use href="#pin"/></svg><a href="#visite">Rua Castro Alves, 22</a></span>
+          <span><svg class="star" aria-hidden="true"><use href="#star"/></svg><a href="#avaliacoes"><b>5,0</b> no Google (73 avaliações)</a></span>
+        </div>
+        <a href="#clinica" class="down" aria-label="Conheça a clínica"><span class="label">Conheça a clínica</span><span class="round"><svg aria-hidden="true"><use href="#down"/></svg></span></a>
+      </div>
+    </section>
+    <section class="inside" id="clinica" aria-labelledby="recepcao">
+      <div class="intro wrap">
+        <div><p class="kicker">Por dentro</p><h2 id="recepcao">Chegue e <em>respire.</em></h2></div>
+        <p>Ambiente acolhedor, equipe multidisciplinar e cuidado para cada fase da mulher.</p>
+      </div>
+      <figure class="room">
+        <img src="img/03-recepcao-recorte.jpg" width="1080" height="700" alt="Recepção da clínica com poltronas claras, mesa dourada e balcão junto à parede de mármore.">
+        <figcaption>A recepção, na Castro Alves.</figcaption>
+      </figure>
+    </section>
+    <section class="portrait doctor" id="dra-malu" aria-labelledby="malu">
+      <div class="portrait-copy wrap">
+        <p class="kicker">Saúde da mulher</p>
+        <h2 id="malu">Dra. Malu <em>Dantas</em></h2>
+        <p>Saúde da mulher na Femmelis.</p>
+        <a class="action booking" href="https://wa.me/5575998817969?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Agendar consulta<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure><img src="img/04-dra-malu-verde-limpa.jpg" width="1080" height="1350" alt="Dra. Malu Dantas de blazer verde, com a flor da Femmelis ao fundo."></figure>
+    </section>
+    <section class="services" id="especialidades" aria-labelledby="especialidades-titulo">
+      <svg class="flower watermark" aria-hidden="true"><use href="#flor"/></svg>
+      <div class="wrap">
+        <p class="kicker">Especialidades</p>
+        <h2 id="especialidades-titulo">Do que você<br><em>precisa</em> hoje?</h2>
+        <div class="service-grid">
+          <ol class="index" role="list">
+            <li>Ginecologia</li><li>Medicina integrativa</li><li>Obstetrícia</li><li>Ultrassonografia</li><li>Dermatologia</li><li>Cardiologia</li><li>Nutrição</li><li>Teste genético</li><li>Laser íntimo e facial</li>
+          </ol>
+          <p class="note">Dias de atendimento variam por especialidade. Confirme a agenda pelo <a href="https://wa.me/5575998817969?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">WhatsApp</a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="portrait review" id="avaliacoes" aria-labelledby="nota">
+      <div class="portrait-copy wrap">
+        <p class="kicker">Quem já veio</p>
+        <div class="rating">
+          <h2 id="nota">5,0</h2>
+          <div><span class="stars" aria-hidden="true"><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg><svg class="star"><use href="#star"/></svg></span>73 avaliações<br>no Google</div>
+        </div>
+        <blockquote>“O ambiente é agradável, organizado, limpo e acolhedor”</blockquote>
+        <cite>Abigail Souza, no Google</cite>
+      </div>
+      <figure><img src="img/05-dra-malu-branco-limpa.jpg" width="1080" height="1350" alt="Dra. Malu Dantas sentada, de blazer branco, ao lado do símbolo da clínica."></figure>
+    </section>
+    <section class="visit dark" id="visite" aria-labelledby="visita">
+      <svg class="flower watermark" aria-hidden="true"><use href="#flor"/></svg>
+      <div class="wrap">
+        <div class="visit-grid">
+          <div><p class="kicker">Visite a Femmelis</p><h2 id="visita">A flor acesa<br>é <em>aqui.</em></h2></div>
+          <div>
+            <div class="info">
+              <address><svg aria-hidden="true"><use href="#pin"/></svg><span>Rua Castro Alves, 22<br>Ribeira do Pombal/BA</span></address>
+              <p><svg aria-hidden="true"><use href="#clock"/></svg><span>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</span></p>
+            </div>
+            <div class="visit-actions">
+              <a class="action route" href="https://www.google.com/maps/place/Femmelis+Clinica+da+Mulher/@-10.8361622,-38.5357188,17z/data=!4m6!3m5!1s0x711f1d9a788c2a5:0x68ca64c9cc083f80!8m2!3d-10.8361622!4d-38.5357188!16s%2Fg%2F11xcyhld10" target="_blank" rel="noopener">Traçar rota<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="action booking" href="https://wa.me/5575998817969?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Agendar consulta<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <a class="brand" href="#inicio" aria-label="Femmelis Clínica da Mulher, início"><svg class="flower" aria-hidden="true"><use href="#flor"/></svg><span><b>FEMMELIS</b><small>CLÍNICA DA MULHER</small></span></a>
+          <a class="social" href="https://www.instagram.com/femmelis_/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>@femmelis_</a>
+          <a class="round up" href="#inicio" aria-label="Voltar ao início"><svg aria-hidden="true"><use href="#down"/></svg></a>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <div class="dock">
+    <a class="action" href="https://wa.me/5575998817969?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Agendar consulta<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <script>
+    const menu = document.querySelector('details');
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

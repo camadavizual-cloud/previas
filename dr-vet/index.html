@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Dr.Vet | Clínica veterinária 24 horas e pet shop em Ribeira do Pombal</title>
+  <meta name="description" content="Urgência e emergência veterinária 24 horas na Dr.Vet em Ribeira do Pombal, BA. Conheça os serviços da clínica e do pet shop e veja como chegar.">
+  <meta name="theme-color" content="#0C1330">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Lexend:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --night:#0c1330;
+      --panel:#2c2f6e;
+      --purple:#5b4680;
+      --red:#c8343e;
+      --ice:#eef0f6;
+      --lavender:#c4b2fa;
+      --line:rgba(238,240,246,.23);
+      --mono:"IBM Plex Mono", "Courier New", monospace;
+      --side:clamp(20px,5.6vw,86px);
+      --space:clamp(54px,7.5vw,116px);
+      --dock:calc(80px + env(safe-area-inset-bottom));
+    }
+    * {box-sizing:border-box}
+    html {scroll-padding-bottom:var(--dock);background:var(--night)}
+    body,h1,h2,p,figure,ul {margin:0}
+    body {font:400 1rem/1.55 Lexend,Arial,sans-serif;color:var(--night);background:white;padding-bottom:var(--dock)}
+    a {color:inherit;text-decoration:none}
+    a:focus-visible {outline:3px solid currentColor;outline-offset:5px}
+    img {display:block;width:100%;height:auto}
+    svg {display:block;width:1.28em;height:1.28em;flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.85}
+    .symbols {position:absolute;width:0;height:0}
+    .wrap {width:min(calc(100% - 2 * var(--side)),1260px);margin-inline:auto}
+    .dark {background:var(--night);color:white}
+    .preview {font-size:12px;line-height:1.45;background:var(--panel);color:white;padding:7px 16px;text-align:center;text-wrap:balance}
+    .mast {border-bottom:1px solid rgba(255,255,255,.15)}
+    .bar,nav,.brand,.phone,.action,.text-link,.rating,.stars,.kicker,.caption,.contact-line,.bottom,.social {display:flex;align-items:center}
+    .bar,.caption,.bottom {justify-content:space-between}
+    .bar {min-height:74px;gap:10px}
+    .brand {font-weight:800;font-size:clamp(29px,3.05vw,43px);letter-spacing:-.075em;line-height:1}
+    .brand b {color:var(--red);font-weight:inherit}
+    .symbol {width:1.51em;aspect-ratio:1.38;overflow:clip;position:relative;margin-right:.18em}
+    .symbol img {width:151%;max-width:none;position:absolute;left:-24%;top:-22%}
+    nav {display:none}
+    .phone {font:600 clamp(14px,3.7vw,16px)/1.3 var(--mono);gap:8px;white-space:nowrap}
+    .phone svg {color:var(--lavender);width:18px}
+    .action,.text-link {width:fit-content;gap:12px;font-weight:600;line-height:1.25}
+    .action {justify-content:center;padding:16px 22px;min-height:56px;background:var(--red);color:white;border-radius:5px}
+    .action svg:first-child {width:23px;height:23px}
+    .action svg:last-child:not(:first-child) {width:18px;height:18px;margin-left:10px}
+    .text-link {border-bottom:1px solid;padding-block:9px;gap:1em}
+    .dock {background:var(--night);padding:10px var(--side) calc(12px + env(safe-area-inset-bottom));position:fixed;bottom:0;left:0;right:0;z-index:10;border-top:1px solid var(--line)}
+    .dock .action {width:100%;padding-inline:12px}
+    .kicker {gap:10px;font:600 12px/1.55 var(--mono);letter-spacing:.075em;text-transform:uppercase;color:var(--purple)}
+    .dark .kicker,.services .kicker {color:var(--lavender)}
+    .kicker::before {content:"";width:26px;height:2px;background:currentColor;flex:none}
+    h1,h2 {font-weight:800;letter-spacing:-.06em;line-height:1.02}
+    h2 {font-size:clamp(39px,4.9vw,72px);text-wrap:balance}
+    h2 em {font-style:normal;color:var(--purple)}
+    .copy {font-size:clamp(16px,1.48vw,21px);line-height:1.58;max-width:39ch;text-wrap:pretty}
+    .hero {background:radial-gradient(ellipse at 90% 72%,#232051 0%,transparent 57%),var(--night)}
+    .hero-inner {display:grid;gap:33px;padding-block:37px 45px}
+    .intro {container-type:inline-size;min-width:0;align-self:center}
+    .intro .kicker {font-size:clamp(11px,3.3cqw,14px);letter-spacing:.046em;color:#ded6fa;line-height:1.6}
+    .intro .kicker::before {width:9px;height:9px;background:#ef505b;border-radius:50%;box-shadow:0 0 0 5px #c8343e30;margin:0 3px 0 4px;align-self:flex-start;margin-top:.42em}
+    .intro .place {white-space:nowrap}
+    h1 {margin:clamp(18px,4.1cqw,32px) 0 clamp(18px,4.5cqw,32px);text-transform:uppercase;line-height:.99}
+    h1 span {display:block;font-size:13.8cqw;white-space:nowrap;margin-left:-.045em;letter-spacing:-.063em}
+    h1 span + span {font-size:19.9cqw;color:var(--lavender);line-height:.98;margin-top:.035em;letter-spacing:-.07em}
+    h1 b {font-weight:inherit;color:#e44752}
+    .intro .copy {color:#e3e5f1;max-width:39ch}
+    .intro .action {display:none}
+    .rating {flex-wrap:wrap;gap:8px;margin-top:19px;font-size:14px;color:#d9deee}
+    .rating strong {font-weight:600;color:#fff}
+    .rating .stars {gap:2px;color:#ffca63;margin-right:3px}
+    .stars svg {width:15px;height:15px;fill:currentColor;stroke:none}
+    /* A lateral do letreiro reproduz a leitura vertical do telefone na entrada. */
+    .rail {display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:14px 0;background:var(--panel);color:white;font:700 19px/1 var(--mono);width:44px}
+    .rail::before,.rail::after {content:"";width:6px;height:6px;border-radius:50%;background:#cbcfe5;box-shadow:0 1.5px 1px #0c133069,inset 0 1px 1px white}
+    .digits {display:flex;flex-direction:column;align-items:center;gap:.35em}
+    .digits span {writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.09em;line-height:1}
+    .digits i {font-style:normal;line-height:.5}
+    .portrait {display:grid;grid-template-columns:minmax(0,1fr) auto;align-self:center;position:relative;margin:0 7px 7px 0;background:var(--purple);border:1px solid #a18fc7;box-shadow:7px 7px 0 var(--purple)}
+    .portrait .rail {border-left:1px solid #a18fc7;font-size:clamp(16px,5vw,23px)}
+    .portrait-main {position:relative;min-width:0}
+    .portrait-photo {background:linear-gradient(142deg,#bfdef3 36%,#c7e2f5 66%);overflow:clip}
+    /* O recorte começa em x=440 na arte, abrindo abaixo das letras para manter o filhote. */
+    .portrait-photo img {width:105.37%;max-width:none;margin-left:-3.415%;clip-path:polygon(40.75% 0,98.15% 0,98.15% 100%,0 100%,0 59%,31.5% 59%,40.75% 56.9%)}
+    .caption {padding:12px 14px;gap:6px;flex-wrap:wrap;line-height:1.25;font-weight:600;font-size:14px}
+    .caption span {font:500 10px/1.4 var(--mono);letter-spacing:.055em;text-transform:uppercase;color:white}
+    .store {position:relative;isolation:isolate;background:var(--purple);color:white;overflow:clip}
+    .store-image {position:relative;aspect-ratio:1030/760;overflow:clip}
+    .store-image img {width:155.34%;max-width:none}
+    .store-info {display:flex;align-items:flex-start;flex-direction:column;gap:18px;padding-block:32px 37px}
+    .store h2 {font-size:clamp(34px,4.5vw,68px)}
+    .store .text-link {white-space:nowrap}
+    .store-number {display:flex;position:absolute;align-items:center;justify-content:center;gap:4%;background:var(--panel);font:600 min(2.7vw,40px)/1 var(--mono);width:43%;height:auto;aspect-ratio:8.7;top:29.5%;left:55.7%;transform:rotate(2.65deg);transform-origin:left center}
+    .services {background:var(--panel);color:white}
+    .service-layout {padding-block:var(--space);display:grid;gap:35px}
+    .service-layout .kicker {margin-bottom:15px}
+    .service-list {list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:29px 0 24px;column-gap:16px}
+    .service-list li {display:flex;align-items:center;gap:8px;line-height:1.35;padding:14px 0;border-top:1px solid var(--line);font-weight:400;letter-spacing:-.025em}
+    .service-list li::before {content:"";width:13px;height:13px;background:#f0545e;flex:none;clip-path:polygon(32% 0,68% 0,68% 32%,100% 32%,100% 68%,68% 68%,68% 100%,32% 100%,32% 68%,0 68%,0 32%,32% 32%)}
+    .service-list li:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+    .specialty {font-size:clamp(16px,1.4vw,20px);letter-spacing:-.02em}
+    .specialty strong {display:block;color:#d1c4f6;font:600 12px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px}
+    .room {display:flex;align-self:center;border:1px solid #ffffff66}
+    .room img {flex:1;width:0;min-width:0;aspect-ratio:4/5;object-fit:cover;object-position:center 32%}
+    .room .rail {background:var(--night);border-left:1px solid #ffffff66}
+    .after-hours,.pet-layout {display:grid;padding-block:var(--space);align-items:center;gap:36px}
+    .section-text h2 {margin:18px 0}
+    .section-text .copy {color:#41445e;max-width:32ch}
+    .section-text .action {display:none}
+    .sign-space {position:relative;display:flex;justify-content:center;align-items:center;isolation:isolate}
+    .sign-space::before {content:"";background:var(--ice);position:absolute;inset:11% 0;z-index:-2}
+    .sign-space::after {content:"24h";font-weight:800;position:absolute;font-size:clamp(122px,36vw,230px);letter-spacing:-.09em;line-height:1;color:transparent;-webkit-text-stroke:1.5px #b8b6da;z-index:-1}
+    .totem {width:47%;max-width:238px;position:relative;aspect-ratio:360/670;overflow:clip;box-shadow:7px 7px 0 var(--purple)}
+    .totem img {position:absolute;width:250%;max-width:none;top:-71.642%;left:-88.889%}
+    .totem::before,.totem::after,.totem .mask {content:"";position:absolute;z-index:1;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);background:#d5d6d74d;transform:rotate(5deg);left:11%;width:39%;top:43.4%;height:2.8%}
+    .totem::after {top:47.55%;transform:rotate(6deg)}
+    .totem .mask {top:86.6%;left:14.6%;width:31%;height:3.4%;transform:rotate(11deg)}
+    .pets {background:var(--ice)}
+    .pet-photos {position:relative;padding-right:24%;margin-bottom:5%}
+    .bath {aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+    .glasses {position:absolute;width:43%;right:1.5%;bottom:-5%;border:7px solid white;box-shadow:0 12px 30px #0c133025;transform:rotate(6deg);aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+    .contact {display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;padding-block:var(--space)}
+    .contact h2 {font-size:clamp(36px,4.3vw,62px);margin-bottom:24px}
+    .contact .rail {grid-column:2;grid-row:1/3;width:39px;background:var(--purple)}
+    address {font-style:normal;display:grid;gap:18px}
+    .contact-line {align-items:flex-start;gap:13px}
+    .contact-line svg {color:var(--lavender);margin-top:.13em}
+    .contact-line span {font:600 16px/1.55 var(--mono)}
+    .buttons {margin-top:24px;display:flex;flex-wrap:wrap;gap:16px}
+    .buttons .action:first-child {background:transparent;border:1px solid #a6a9c1}
+    .buttons .action:last-child {display:none}
+    .bottom {border-top:1px solid var(--line);padding:24px 0;flex-wrap:wrap;gap:20px}
+    .bottom .brand {font-size:28px}
+    .social {font:500 14px/1.4 var(--mono);gap:8px}
+    @media(max-width:360px) {
+      .service-list {grid-template-columns:1fr}
+      .service-list li:nth-last-child(2){border-bottom:0}
+      .rating {font-size:13px;gap:5px}
+      .rating .stars {gap:0}
+      .portrait .rail,.room .rail {font-size:15px}
+      .contact-line {gap:7px}
+    }
+    @media(min-width:560px) and (max-width:899px) {
+      .wrap {max-width:620px}
+      .intro .action {display:none}
+      .portrait {width:80%;justify-self:center}
+      .room,.pet-photos {width:80%;justify-self:center}
+      .service-list li {font-size:18px}
+      .sign-space::after {font-size:29vw}
+    }
+    @media(min-width:760px) {
+      .store-image {aspect-ratio:1030/485}
+      .store-number {top:46%}
+      .store-image::after {content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,12,38,.96),rgba(8,12,38,.68) 23%,transparent 43%)}
+      .store-info {position:absolute;inset:auto 0 0;flex-direction:row;align-items:center;justify-content:space-between;padding-block:4.6vw}
+    }
+    @media(min-width:900px) {
+      :root {--dock:0px}
+      .dock {display:none}
+      .bar {min-height:88px}
+      nav {display:flex;gap:clamp(20px,2.9vw,48px);font-size:15px}
+      nav a,.phone,.social {padding-block:10px}
+      .phone {border-left:1px solid var(--line);padding-left:clamp(20px,2.5vw,40px)}
+      .hero-inner {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:5.4%;padding-block:clamp(47px,4.5vw,76px) clamp(55px,5.4vw,88px)}
+      .intro .action,.section-text .action,.buttons .action:last-child {display:flex}
+      .intro .action,.section-text .action {margin-top:clamp(24px,2.45vw,38px)}
+      .rating {margin-top:clamp(23px,2.3vw,38px);font-size:15px}
+      .stars svg {width:17px;height:17px}
+      .portrait {margin:0 11px 11px 0;box-shadow:11px 11px 0 var(--purple)}
+      .rail,.contact .rail {width:clamp(48px,4.7vw,68px);font-size:clamp(19px,1.8vw,25px);padding-block:19px}
+      .portrait .rail {font-size:clamp(19px,1.95vw,26px)}
+      .caption {padding:15px 18px;font-size:clamp(14px,1.22vw,18px)}
+      .caption span {font-size:clamp(10px,.84vw,12px)}
+      .service-layout {grid-template-columns:37% 1fr;gap:7.5%;align-items:center}
+      .room {grid-area:1/1}
+      .service-list {margin:clamp(30px,3vw,50px) 0 30px;column-gap:6%}
+      .service-list li {font-size:clamp(16px,1.47vw,22px);padding:clamp(14px,1.4vw,23px) 0;gap:13px}
+      .service-list li::before {width:16px;height:16px}
+      .after-hours {grid-template-columns:47% 46%;gap:7%;padding-block:clamp(65px,6.3vw,96px)}
+      .sign-space::after {font-size:min(19vw,262px)}
+      .sign-space .totem {width:39%}
+      .pet-layout {grid-template-columns:47% 43%;gap:10%}
+      .pet-photos {grid-area:1/1}
+      .glasses {border-width:10px}
+      .section-text h2 {margin:23px 0}
+      .contact {grid-template-columns:1fr auto auto;align-items:center;gap:5%;padding-block:clamp(60px,6vw,88px)}
+      .contact .rail {grid-area:1/3;font-size:18px;align-self:stretch}
+      .buttons {margin:0;flex-direction:column-reverse}
+      .buttons .action {width:100%}
+      address {gap:20px;font-size:18px}
+      .contact-line span {font-size:18px}
+      .bottom .brand {font-size:33px}
+      .social {font-size:16px}
+    }
+    @media(hover:hover) {
+      .action:hover {background:#ab2633}
+      .buttons .action:first-child:hover {background:var(--panel)}
+      nav a:hover,.phone:hover,.social:hover,.text-link:hover {color:var(--lavender)}
+      .rail:hover {background:#473675}
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      html {scroll-behavior:smooth}
+      a {transition:color .18s,background-color .18s}
+      .action svg:last-child {transition:transform .18s}
+      .action:hover svg:last-child:not(:first-child) {transform:translate(2px,-2px)}
+    }
+  </style>
+</head>
+<body id="inicio">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M21.8 11.8A9.8 9.8 0 0 1 7.2 20.4L2 22l1.5-5.2a9.8 9.8 0 1 1 18.3-5Z"/>
+      <path stroke="none" fill="currentColor" d="M8.2 6.5c-.5 0-1 .2-1.5.9-.4.6-.8 1.4-.6 2.5.2 1.5 1.6 3.5 3.1 4.9 1.6 1.5 4.1 2.7 5.8 2.6 1.4-.1 2.6-1 2.7-2.6 0-.3-.1-.5-.4-.6l-2.6-1.3c-.3-.1-.6-.1-.8.2l-1.1 1.3c-.1.2-.4.2-.6.1a8.4 8.4 0 0 1-3.5-3.1c-.1-.2-.1-.4.1-.6l.9-1.1c.1-.2.2-.4.1-.7L8.9 7c-.2-.4-.4-.5-.7-.5Z"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="m8.7 3.8 1.1 3.7c.2.7 0 1.4-.5 1.9l-1.6 1.4a16 16 0 0 0 5.6 5.6l1.5-1.7c.4-.5 1.1-.7 1.8-.5l3.6 1.2c.8.2 1.3.9 1.3 1.7v2.7c0 1-.9 1.9-2 1.8C10.9 20.8 3.2 13.1 2.4 4.5c-.1-1.1.7-2 1.8-2H7c.8 0 1.5.5 1.7 1.3Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.3 7.2 7.9.9-5.8 5.5 1.5 7.9-6.9-4-6.9 4 1.5-7.9L.8 9.1l7.9-.9Z"/></symbol>
+    <symbol id="insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r=".65" fill="currentColor"/></symbol>
+  </svg>
+  <div class="preview">Prévia criada por IAcuca para apresentação. Não é o site oficial.</div>
+  <header class="mast dark">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="Dr.Vet, início"><span class="symbol"><img src="img/00-logo.jpg" width="150" height="150" alt=""></span><b>Dr.</b>Vet</a>
+      <nav aria-label="Navegação principal">
+        <a href="#clinica">A clínica</a><a href="#servicos">Serviços</a><a href="#pet-shop">Pet shop</a><a href="#contato">Localização</a>
+      </nav>
+      <a class="phone" href="tel:+5575998534602"><svg aria-hidden="true"><use href="#phone"/></svg>(75) 99853-4602</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero dark" aria-labelledby="chamada">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="kicker"><span>Dr.Vet · Clínica e pet shop <span class="place">· Ribeira do Pombal</span></span></p>
+          <h1 id="chamada"><span>Funcionamos</span> <span>24 horas<b>.</b></span></h1>
+          <p class="copy">Urgência e emergência veterinária, todos os dias, na R. Abelardo Gama, 79.</p>
+          <a class="action" href="https://wa.me/message/IOJOHH4RJP7GK1"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Chamar no WhatsApp<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <div class="rating">
+            <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <strong>4,9 no Google</strong><span>·</span> 82 avaliações
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-main">
+            <div class="portrait-photo"><img src="img/04-veterinario-filhote.jpg" width="1080" height="1337" alt="O veterinário Marcel Marques sorrindo com um filhote no colo" fetchpriority="high"></div>
+            <figcaption class="caption">Dr. Marcel Marques <span>Médico veterinário</span></figcaption>
+          </div>
+          <a class="rail" href="tel:+5575998534602" aria-label="Ligar para (75) 99853-4602"><span class="digits" aria-hidden="true"><span>75</span><span>99853</span><i>-</i><span>4602</span></span></a>
+        </figure>
+      </div>
+    </section>
+    <section class="store" id="clinica" aria-labelledby="placa">
+      <div class="store-image">
+        <img src="img/01-fachada-letreiro.jpg" width="1600" height="900" alt="Fachada da Dr.Vet com o letreiro roxo e o painel azul de serviços junto à porta">
+        <span class="store-number" aria-hidden="true"><svg><use href="#whatsapp"/></svg>(75) 99853-4602</span>
+      </div>
+      <div class="wrap store-info">
+        <h2 id="placa">É aqui, na placa roxa.</h2>
+        <a class="text-link" href="#contato"><svg aria-hidden="true"><use href="#pin"/></svg>Como chegar<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="services" id="servicos" aria-labelledby="lista">
+      <div class="wrap service-layout">
+        <div>
+          <p class="kicker">Clínica veterinária</p>
+          <h2 id="lista">Nossos serviços</h2>
+          <ul class="service-list">
+            <li>Consultas</li><li>Cirurgias</li><li>Internamento</li><li>Raio X digital</li>
+            <li>Ultrassom abdominal</li><li>Exames laboratoriais</li><li>Vacinas importadas</li><li>Farmácia veterinária</li>
+          </ul>
+          <p class="specialty"><strong>Especialidades</strong>Clínica cirúrgica e dermatologia</p>
+        </div>
+        <div class="room">
+          <img src="img/03-consultorio.jpg" alt="Mesa de atendimento no consultório e painel da Dr.Vet na parede" width="900" height="1600">
+          <a class="rail" href="tel:+5575998534602" aria-label="Ligar para (75) 99853-4602"><span class="digits" aria-hidden="true"><span>75</span><span>99853</span><i>-</i><span>4602</span></span></a>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="urgencia">
+      <div class="wrap after-hours">
+        <div class="section-text">
+          <p class="kicker">De madrugada também</p>
+          <h2 id="urgencia">Passou mal<br><em>fora de hora?</em></h2>
+          <p class="copy">Chame no WhatsApp. A Dr.Vet funciona 24 horas.</p>
+          <a class="action" href="https://wa.me/message/IOJOHH4RJP7GK1"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Chamar no WhatsApp<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="sign-space">
+          <div class="totem"><img src="img/02-totem-24h.jpg" alt="Totem de atendimento 24 horas na calçada da Dr.Vet" width="900" height="1600"><span class="mask"></span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pets" id="pet-shop" aria-labelledby="banho">
+      <div class="wrap pet-layout">
+        <div class="section-text">
+          <p class="kicker">Pet shop</p>
+          <h2 id="banho">Banho, tosa<br><em>e Táxi Dog.</em></h2>
+          <p class="copy">E ainda hotelzinho e pet shop no mesmo endereço.</p>
+        </div>
+        <div class="pet-photos">
+          <img class="bath" src="img/05-banho.jpg" alt="Cachorro recebendo carinho durante o banho" width="828" height="1472">
+          <img class="glasses" src="img/06-cachorro-oculos.jpg" alt="Cachorrinho de óculos de sol em frente ao painel da Dr.Vet" width="480" height="854">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="dark" id="contato">
+    <div class="wrap contact">
+      <div>
+        <h2>Onde e quando</h2>
+        <address>
+          <div class="contact-line"><svg aria-hidden="true"><use href="#pin"/></svg><p>R. Abelardo Gama, 79, Centro<br>Ribeira do Pombal, BA</p></div>
+          <div class="contact-line"><svg aria-hidden="true"><use href="#clock"/></svg><span>Aberto 24 horas, todos os dias</span></div>
+          <a class="contact-line" href="tel:+5575998534602"><svg aria-hidden="true"><use href="#phone"/></svg><span>(75) 99853-4602</span></a>
+        </address>
+      </div>
+      <div class="buttons">
+        <a class="action" href="https://www.google.com/maps/place/Dr.Vet+Cl%C3%ADnica+e+Petshop/@-10.8321553,-38.5420102,17z/data=!4m6!3m5!1s0x711f1017cbe3991:0x46c11c489f470353!8m2!3d-10.8321553!4d-38.5420102!16s%2Fg%2F11pl9yvl02"><svg aria-hidden="true"><use href="#pin"/></svg>Traçar rota<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="action" href="https://wa.me/message/IOJOHH4RJP7GK1"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Chamar no WhatsApp<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <a class="rail" href="tel:+5575998534602" aria-label="Ligar para (75) 99853-4602"><span class="digits" aria-hidden="true"><span>75</span><span>99853</span><i>-</i><span>4602</span></span></a>
+    </div>
+    <div class="wrap bottom">
+      <a class="brand" href="#inicio" aria-label="Dr.Vet, voltar ao início"><b>Dr.</b>Vet</a>
+      <a class="social" href="https://www.instagram.com/dr.vet_clinica/"><svg aria-hidden="true"><use href="#insta"/></svg>@dr.vet_clinica</a>
+    </div>
+  </footer>
+  <div class="dock">
+    <a class="action" href="https://wa.me/message/IOJOHH4RJP7GK1"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Chamar no WhatsApp<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</body>
+</html>

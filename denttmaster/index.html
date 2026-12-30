@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>DenttMaster | Odontologia Avançada em Ribeira do Pombal, BA</title>
+  <meta name="description" content="Conheça a DenttMaster em Ribeira do Pombal. Desde 2004, atendimento em odontologia, com aparelhos, facetas, implantes e clínica geral. Agende sua avaliação.">
+  <meta name="theme-color" content="#141319">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&amp;family=Jost:wght@400;500;600&amp;display=swap">
+  <style>
+    :root {
+      --ink:#141319;
+      --navy:#192035;
+      --gold:#c6ae6a;
+      --light-gold:#dfc68a;
+      --ivory:#f4efe6;
+      --blue:#2f78c4;
+      --serif:"Bodoni Moda","Bodoni 72",Georgia,serif;
+      --edge:clamp(22px,6.25vw,108px);
+      --width:1320px;
+      --space:clamp(64px,8vw,128px);
+      --dock:calc(76px + env(safe-area-inset-bottom));
+    }
+    * {box-sizing:border-box}
+    html {scroll-padding-bottom:var(--dock)}
+    body {margin:0;background:var(--ink);color:var(--ivory);font:400 17px/1.5 "Jost","Avenir Next",sans-serif}
+    h1,h2,p,ul,figure,blockquote {margin:0}
+    a {text-decoration:none;color:inherit}
+    a:focus-visible,summary:focus-visible {outline:3px solid var(--blue);outline-offset:5px}
+    img,svg {display:block}
+    img {width:100%;height:auto}
+    .symbols {width:0;height:0;position:absolute}
+    .wrap {width:min(calc(100% - var(--edge)*2), var(--width));margin-inline:auto}
+    h1,h2,blockquote {font-family:var(--serif);font-weight:400;letter-spacing:-.055em;line-height:1.05}
+    h2 {font-size:clamp(42px,6vw,92px)}
+    em {font-weight:400}
+    .label {font:500 12px/1.55 "Jost","Avenir Next",sans-serif;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;align-items:center}
+    .label::before {content:"";width:36px;height:1px;background:currentColor}
+    .notice {background:#282731;color:#f6f3ed;font-size:13px;font-weight:400;text-align:center;line-height:1.4;padding:7px 12px;text-wrap:balance}
+    .notice strong {font-weight:600}
+    .button {display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:15px 25px;background:var(--gold);color:var(--ink);font-weight:600;font-size:16px;line-height:1.3;border:1px solid transparent;border-radius:3px;text-align:center}
+    .button svg,.insta svg {width:22px;height:22px;flex:none}
+    .button:hover {background:#e2cb91}
+    .dock {position:fixed;bottom:0;left:0;right:0;z-index:10;padding:10px max(16px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:var(--ink);box-shadow:0 -1px #c6ae6a47}
+    .dock .button {width:100%}
+    .top,.bottom {display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .top {min-height:80px;border-bottom:1px solid #f4efe62b;position:relative;z-index:4}
+    .brand {width:clamp(200px,19vw,266px);display:flex;align-items:center;gap:4.5%;flex:none}
+    .gem {color:var(--gold);width:20%;aspect-ratio:1.08}
+    .plate {display:block;width:75.5%}
+    .plate img {display:block;width:100%;height:auto}
+    .nav,.top>.button,.intro>.button,.close>.button {display:none}
+    .mobile-nav summary {list-style:none;display:grid;align-content:center;justify-items:end;gap:7px;cursor:pointer;width:44px;height:44px}
+    summary::-webkit-details-marker {display:none}
+    summary:before,summary:after {content:"";height:1.5px;background:var(--light-gold);width:29px}
+    summary:after {width:21px}
+    details[open] summary:before {transform:translateY(4px) rotate(45deg)}
+    details[open] summary:after {width:29px;transform:translateY(-4.5px) rotate(-45deg)}
+    .mobile-nav nav {position:absolute;left:calc(-1 * var(--edge));right:calc(-1 * var(--edge));top:100%;background:var(--ink);padding:8px var(--edge) 22px;box-shadow:0 16px 24px #0003}
+    .mobile-nav a {display:block;border-top:1px solid #ffffff28;padding:13px 0}
+    .nav a:hover,.mobile-nav a:hover,.insta:hover,.up:hover {color:var(--light-gold)}
+    /* Cartaz. A moldura e o recorte usam as coordenadas originais da foto. */
+    .poster {overflow:clip;position:relative;background:radial-gradient(ellipse 75% 48% at 50% 74%,#34374a,transparent 98%),var(--ink)}
+    .stage {max-width:1540px;margin:auto;position:relative;isolation:isolate;text-align:center}
+    .eyebrow {padding-top:32px;color:var(--light-gold);font-size:clamp(10px,2.7vw,12px);text-transform:uppercase;letter-spacing:.115em;font-weight:500;line-height:1.5}
+    .eyebrow span {padding-inline:.24em}
+    .words {display:block;font-size:clamp(54px,16vw,96px);line-height:.98;margin:14px 0 0;letter-spacing:-.055em}
+    .words em {display:block;color:var(--light-gold);letter-spacing:-.064em}
+    .date {display:block;position:relative;margin:21px auto 0;width:94%}
+    .since {display:flex;gap:14px;align-items:center;justify-content:center;font:italic 400 clamp(21px,5.2vw,28px)/1 var(--serif);letter-spacing:-.03em}
+    .since:before,.since:after {content:"";width:11%;background:var(--gold);height:1px;opacity:.7}
+    .year {width:100%;color:var(--gold);overflow:visible}
+    .year text {font:500 389px var(--serif);letter-spacing:-.05em;font-variant-numeric:lining-nums}
+    .watermark {position:absolute;width:138%;height:auto;top:-15%;left:-19%;z-index:-1;color:#c6ae6a42}
+    .team {position:relative;z-index:1;width:115%;margin:-14.5% 0 0 -7.5%;clip-path:url(#equipe)}
+    .intro {position:relative;z-index:2;margin:-25% auto 0;padding:11% var(--edge) 26px;background:linear-gradient(transparent,#141319ef 42%,#141319 84%)}
+    .intro p {font-size:16px;color:#f1ede8;line-height:1.45;max-width:390px;margin:auto;text-wrap:pretty}
+    .rating {display:flex;justify-content:center;align-items:center;gap:8px;font-size:16px;margin-top:14px}
+    .rating strong {font-weight:500;color:var(--light-gold);display:flex;align-items:center;gap:5px}
+    .rating svg {width:16px;height:16px}
+    .rating:hover {text-decoration:underline;text-underline-offset:5px}
+    /* Avaliação */
+    .proof {background:var(--gold);color:var(--ink)}
+    .review {display:grid;gap:26px;padding-block:36px;text-align:center;align-items:center}
+    .score {display:flex;align-items:center;justify-content:center;gap:20px;text-align:left}
+    .score b {font:500 clamp(64px,6.4vw,98px)/1 var(--serif);letter-spacing:-.07em;font-variant-numeric:lining-nums}
+    .stars {display:flex;gap:5px;margin:4px 0 5px}
+    .stars svg {width:21px;height:21px}
+    .score figcaption {font-size:16px}
+    .quote {position:relative;border-top:1px solid #1413194d;padding-top:24px}
+    blockquote {font-size:clamp(23px,2.25vw,36px);letter-spacing:-.028em;line-height:1.26;font-style:italic;text-wrap:balance}
+    .quote figcaption {font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.16em;margin-top:12px}
+    /* Especialidades */
+    .paper {background:var(--ivory);color:var(--navy)}
+    .services {padding-block:var(--space)}
+    .paper .label {color:#755c26}
+    .services h2 {margin:20px 0 14px}
+    .services h2 em,.where h2 em {color:#85682d}
+    .services h2 em {white-space:nowrap}
+    .services .lead {font-size:clamp(20px,2vw,30px)}
+    .list {padding:0;list-style:none;display:grid;margin:38px 0 26px;column-gap:7%}
+    .list li {border-top:1px solid #19203540;padding:17px 0;display:flex;gap:16px;align-items:center;font:400 clamp(22px,2.45vw,38px)/1.2 var(--serif);letter-spacing:-.04em}
+    .list li:last-child {border-bottom:1px solid #19203540}
+    .list svg {flex:none;color:#9f7e36;width:clamp(23px,2.15vw,32px);aspect-ratio:1.08}
+    .also {font-size:clamp(17px,1.5vw,22px)}
+    .also strong {font-weight:500}
+    /* Os ambientes */
+    .home {background:#e9e1d2;color:var(--ink);position:relative}
+    .main-view {position:relative;overflow:hidden;aspect-ratio:1.2}
+    .main-view img,.seat img,.wide img,.detail img,.facade img {object-fit:cover;height:100%}
+    .main-view img {object-position:50% 64%;clip-path:polygon(0 0,100% 0,100% 76%,82% 100%,0 100%)}
+    .main-view:before {content:"";position:absolute;inset:0;clip-path:polygon(100% 72%,100% 88%,82% 100%,77% 100%);background:var(--gold)}
+    .facet {position:absolute;bottom:0;right:0;width:24%;height:32%;color:#f8df9c}
+    .welcome {display:flex;justify-content:space-between;align-items:center;gap:5%;padding:42px var(--edge) 56px}
+    .welcome h2,.office h2 {margin:16px 0 20px}
+    .welcome .label {color:#725722}
+    .welcome p:last-child,.office p:last-child {max-width:365px}
+    .seat {display:none}
+    .office {background:var(--navy);padding-block:var(--space)}
+    .office-content {display:grid;gap:42px;align-items:center}
+    .office .label,.close em,.office em {color:var(--light-gold)}
+    .office em {display:block}
+    .pictures {position:relative;padding:0 0 15% 0}
+    .wide {width:85%;aspect-ratio:1.1}
+    .wide img {object-position:50% 85%}
+    .detail {position:absolute;width:43%;bottom:0;right:0;aspect-ratio:.8;outline:6px solid var(--navy)}
+    .detail img {object-position:36% 85%}
+    .detail:after {position:absolute;content:"";inset:-10% 10% 10% -10%;border:1px solid var(--gold);pointer-events:none}
+    /* Como chegar */
+    .where {padding-block:var(--space);display:grid;align-items:center;gap:32px}
+    .where h2 {font-size:clamp(36px,4.15vw,65px);margin-top:20px;text-wrap:balance}
+    .facade {aspect-ratio:1.68;max-width:632px}
+    .facade img {object-position:50% 43%;filter:brightness(1.22)}
+    .info {display:grid;gap:22px}
+    .info p,.info address {display:flex;gap:16px;font-style:normal}
+    .info svg {flex:none;width:23px;height:23px;margin-top:2px}
+    .route {background:var(--navy);color:var(--ivory);justify-self:start;margin-top:6px;gap:32px;min-height:52px}
+    .route:hover {background:#303d5d}
+    .route svg {width:18px;height:18px;margin:0}
+    .close {display:flex;flex-direction:column;align-items:center;text-align:center;gap:34px;padding-block:var(--space)}
+    .close h2 {text-wrap:balance}
+    .close em {display:block}
+    .bottom {border-top:1px solid #ffffff30;padding-block:25px;flex-wrap:wrap}
+    .bottom .brand {display:none}
+    .insta,.up {display:flex;align-items:center;gap:10px;font-size:16px}
+    .up svg {width:20px;height:20px;color:var(--gold)}
+    .up span {display:none}
+    footer {padding-bottom:var(--dock)}
+    @media (min-width:600px) {
+      .list {grid-template-columns:1fr 1fr}
+      .list li:nth-last-child(2) {border-bottom:1px solid #19203540}
+      .seat {display:block;width:37%;flex:none;aspect-ratio:1.15}
+      .seat img {object-position:50% 70%}
+      .up span {display:inline}
+      .main-view {aspect-ratio:1.9}
+    }
+    @media (max-width:599px) {
+      .welcome {display:grid;grid-template-columns:1fr;gap:28px}
+      .seat {display:block;width:82%;margin-left:auto;aspect-ratio:1.45}
+      .seat img {object-position:50% 67%}
+      .welcome h2 {font-size:clamp(46px,13vw,70px)}
+    }
+    @media (min-width:820px) {
+      :root {--dock:0px}
+      body {font-size:18px}
+      .dock,.mobile-nav {display:none}
+      .top {min-height:clamp(90px,7.65vw,116px)}
+      .nav,.top>.button,.intro>.button,.close>.button {display:flex}
+      .nav {gap:clamp(20px,3.2vw,52px);font-size:16px}
+      .top .button {padding:12px 20px;min-height:48px;color:var(--light-gold);border-color:var(--gold);background:transparent;gap:10px}
+      .top .button:hover {background:var(--gold);color:var(--ink)}
+      .top .button svg {width:20px;height:20px}
+      .poster {background:radial-gradient(ellipse 51% 83% at 73% 69%,#35384b 0%,#222330 51%,transparent 100%),var(--ink)}
+      .stage {width:min(100%,1508px);text-align:left;padding:clamp(54px,5.5vw,88px) 0 clamp(52px,5.5vw,88px) 6.25%;min-height:min(48vw,724px)}
+      .eyebrow {padding:0;font-size:clamp(10px,.9vw,14px);letter-spacing:.14em}
+      .words {font-size:min(7.6vw,115px);margin:23px 0 0 -.045em;width:max-content;line-height:1.01}
+      .date {position:absolute;width:60%;right:2.7%;top:7.2%;margin:0}
+      .since {font-size:clamp(23px,2.35vw,36px)}
+      .year {margin-top:-.5%}
+      .watermark {width:110%;left:-5%;top:-11%}
+      .team {position:absolute;bottom:0;right:1%;width:64%;margin:0;transform:translateY(24.5%);filter:drop-shadow(0 -4px 10px #0002)}
+      .intro {background:none;margin:clamp(24px,2.25vw,36px) 0 0;padding:0;width:34.5%}
+      .intro p {font-size:clamp(17px,1.5vw,22px);margin:0 0 clamp(22px,2.2vw,34px);max-width:19em;line-height:1.5;color:#e3e0dd}
+      .intro .button {width:fit-content;min-height:60px;font-size:17px;padding-inline:27px}
+      .rating {justify-content:flex-start;margin-top:21px;width:max-content;color:#e7e3dd}
+      .review {grid-template-columns:34% 1fr;gap:4%;text-align:left;padding-block:clamp(34px,3.3vw,52px)}
+      .score {justify-content:start;gap:clamp(18px,2vw,34px)}
+      .quote {padding:0 0 0 9%;border-top:none;border-left:1px solid #14131955}
+      blockquote {text-wrap:pretty}
+      .services h2 {margin-top:26px}
+      .list {margin:clamp(46px,5vw,80px) 0 34px}
+      .list li {padding:clamp(22px,2vw,32px) 0;gap:clamp(20px,2vw,32px)}
+      .home {display:grid;grid-template-columns:60% 40%;align-items:stretch}
+      .main-view {aspect-ratio:auto;min-height:min(44vw,730px)}
+      .main-view img {position:absolute;inset:0;object-position:50% 62%}
+      .welcome {padding:clamp(56px,5vw,94px) 0 clamp(56px,5vw,94px) 12%;display:grid;justify-items:start;align-content:center;gap:36px}
+      .welcome h2 {font-size:clamp(42px,4.7vw,78px)}
+      .welcome div {width:90%}
+      .seat {width:78%;max-width:470px;aspect-ratio:1.85}
+      .seat img {object-position:50% 63%}
+      .office-content {grid-template-columns:39% 55%;gap:6%}
+      .office h2 {font-size:clamp(45px,5.25vw,84px);margin:22px 0 28px}
+      .wide {aspect-ratio:1.24}
+      .detail {outline-width:10px}
+      .where {grid-template-columns:1fr 46%;grid-template-rows:auto auto;column-gap:7%;row-gap:34px}
+      .where header {grid-area:1/2}
+      .where h2 {text-wrap:pretty}
+      .where .facade {grid-area:1/1/3/2;width:100%}
+      .where .info {grid-area:2/2}
+      .bottom {padding-block:36px}
+      .bottom .brand {display:flex;width:210px}
+      .close {flex-direction:row;text-align:left;justify-content:space-between}
+      .close h2 {font-size:clamp(48px,5.4vw,84px)}
+      .close .button {flex:none}
+    }
+    @media (min-width:1509px) {.stage {padding-left:94px}}
+    @media (min-width:820px) and (max-width:1050px) {
+      .nav {gap:18px;font-size:15px}
+      .top .button {padding-inline:12px;font-size:15px}
+      .intro {width:35%}
+      .intro .button {padding-inline:13px;font-size:16px}
+      .rating,.score figcaption {font-size:15px}
+      .date {top:auto;bottom:44%}
+      .team {transform:translateY(16%)}
+      .eyebrow {letter-spacing:.08em}
+      .review {grid-template-columns:36% 1fr}
+      .score {gap:12px}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      html {scroll-behavior:smooth}
+      a {transition:color .18s,background-color .18s}
+      .list svg {transition:transform .25s}
+      .list li:hover svg {transform:translateY(-3px)}
+    }
+  </style>
+</head>
+<body id="inicio">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="brilhante" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 73 49 2H204L246 73 112 222ZM49 2l34 72 29 148L160 73l44-71M83 74l43-72 34 71M31 83l36-51h116l28 51-98 109Z"/>
+        <path d="M112 222 93 85l32-53 26 53Z"/>
+      </g>
+      <symbol id="gem" viewBox="0 0 248 224"><use href="#brilhante" stroke-width="6"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 .9 3.43 7.05 7.8 1.1-5.67 5.47 1.37 7.77L12 18.6l-6.93 3.69 1.37-7.77L.77 9.05l7.8-1.1Z"/></symbol>
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path d="M3.83 17.15A9.75 9.75 0 1 1 7.2 20.6l-5.38 1.53Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path fill="currentColor" d="M8.18 6.65c.34-.06 1-.09 1.19.41l1.07 2.39c.28.67-.46 1.22-.83 1.69-.17.21-.23.37-.05.68a8.17 8.17 0 0 0 3.83 3.23c.31.13.46.1.65-.12l1.08-1.32c.21-.29.48-.28.8-.15l2.32 1.12c.35.17.45.27.42.61-.12 1.89-1.65 2.85-3.18 2.75-3.03-.21-6.84-3.04-8.44-6.2-.68-1.33-1-2.86.1-4.27.35-.46.65-.75 1.04-.82Z"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <clipPath id="equipe" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.0009276438 .0012690355)" clip-rule="evenodd" d="
+          M14 710 Q16 654 17 568 Q13 528 21 504 Q31 478 29 448 L27 405 20 362 20 348 Q11 325 19 294 L27 265 Q30 248 40 241
+          Q36 228 45 209 C53 198 50 178 61 148 C70 124 70 100 91 86 C106 75 131 76 145 87 C165 97 169 121 169 147 Q172 169 162 201 L159 224 163 235
+          C187 247 197 242 206 263 L220 299 C225 271 220 259 245 240 Q263 225 262 207 C256 186 271 174 278 141 C283 113 303 88 328 87 Q348 84 357 97 C381 114 388 141 382 182 Q381 190 388 207 L395 233
+          L426 223 Q435 217 458 213 L466 200 465 185 459 172 Q447 174 442 153 Q437 132 451 134 L450 110 Q447 86 461 73 Q466 67 474 66 Q479 53 501 54 C523 55 549 67 553 88 L556 112 555 136 Q567 132 563 148 Q559 169 549 170 L542 184 542 200 554 213 574 225 Q592 224 607 234 Q631 242 641 262 Q653 241 687 232 L694 162 C696 120 711 92 744 86 C773 80 797 104 806 129 C820 164 815 202 829 237 L849 251
+          C861 240 884 239 893 201 C899 179 891 161 904 126 C917 85 934 62 961 65 C997 66 1008 87 1011 139 L1016 224 Q1009 226 1002 232 Q1027 228 1042 265 Q1053 284 1045 338 C1046 361 1028 390 1017 401 L1018 435 Q1048 471 1053 512 Q1056 536 1047 555 L1000 682 Q987 711 991 728 L1000 788H934L927 727Q920 659 934 603 Q862 684 847 732 L848 788H757 L728 662 713 700 698 754 701 788H514 L503 724 494 788H365 L365 741 309 737 300 788H222L241 732 219 731 221 692 192 705 175 788H53L60 726 Q21 731 14 710Z
+          M204 414 Q212 433 233 420 Q239 449 229 494 C212 565 228 598 221 656 Q219 583 211 550Z
+          M620 437 L642 434 Q640 464 651 452 Q667 479 648 514 Q628 563 630 641Z
+          M840 424 Q854 431 879 425 Q878 487 851 528 Q840 477 829 466 L839 462 834 450Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+  <p class="notice">Prévia criada por <strong>IAcuca</strong> para apresentação. Não é o site oficial.</p>
+  <header class="top wrap">
+    <a href="#inicio" class="brand" aria-label="DenttMaster Odontologia Avançada, início">
+      <svg class="gem" aria-hidden="true"><use href="#gem"/></svg>
+      <span class="plate"><img src="img/00-logo-nome.png" alt="DenttMaster Odontologia Avançada"></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#especialidades">Especialidades</a><a href="#clinica">A clínica</a><a href="#local">Como chegar</a>
+    </nav>
+    <a class="button" href="https://wa.me/5575998947930?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar minha avaliação</a>
+    <details class="mobile-nav">
+      <summary aria-label="Menu de navegação"></summary>
+      <nav aria-label="Menu principal"><a href="#especialidades">Especialidades</a><a href="#clinica">A clínica</a><a href="#local">Como chegar</a></nav>
+    </details>
+  </header>
+  <main>
+    <section class="poster" aria-labelledby="sorriso">
+      <div class="stage">
+        <p class="eyebrow">Odontologia avançada <span>·</span> Ribeira do Pombal</p>
+        <h1 id="sorriso" aria-label="Sorrisos lapidados desde 2004">
+          <span class="words">Sorrisos <em>lapidados</em></span>
+          <span class="date">
+            <svg class="watermark" viewBox="0 0 248 224" aria-hidden="true"><use href="#brilhante" stroke-width=".3"/></svg>
+            <span class="since">desde</span>
+            <svg class="year" viewBox="0 0 1050 347" aria-hidden="true">
+              <defs><linearGradient id="ouro" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#e8d49e"/><stop offset=".56" stop-color="#c6ae6a"/><stop offset="1" stop-color="#a88b4c"/></linearGradient></defs>
+              <text x="1" y="315" fill="url(#ouro)" textLength="1021" lengthAdjust="spacingAndGlyphs">2004</text>
+            </svg>
+          </span>
+        </h1>
+        <img class="team" src="img/01-equipe.jpg" alt="Os cinco integrantes da equipe DenttMaster" width="1078" height="788" fetchpriority="high">
+        <div class="intro">
+          <p>Aparelho, facetas, implantes e clínica geral na R. João Fernandes da Gama, 419.</p>
+          <a class="button" href="https://wa.me/5575998947930?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar minha avaliação</a>
+          <a class="rating" href="#avaliacao"><strong>5,0 <svg aria-hidden="true"><use href="#star"/></svg></strong> · <span>270 avaliações no Google</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="proof" id="avaliacao" aria-label="Avaliações no Google">
+      <div class="review wrap">
+        <figure class="score">
+          <b>5,0</b>
+          <figcaption><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>270 avaliações no Google</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>“Atendimento excelente, toda a equipe profissional, superou minhas expectativas.”</blockquote>
+          <figcaption>Avaliação no Google</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="paper" id="especialidades">
+      <div class="services wrap">
+        <p class="label">Especialidades</p>
+        <h2>Cada dente, <em>uma face.</em></h2>
+        <p class="lead">A clínica toda num lugar.</p>
+        <ul class="list">
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Aparelhos ortodônticos</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Clareamentos</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Facetas</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Restaurações</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Canais</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Cirurgias</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Implantes</li>
+          <li><svg aria-hidden="true"><use href="#gem"/></svg>Próteses</li>
+        </ul>
+        <p class="also">Também <strong>clínica geral</strong> e <strong>odontopediatria.</strong></p>
+      </div>
+    </section>
+    <section class="home" id="clinica">
+      <div class="main-view">
+        <img src="img/02-recepcao.jpg" width="1080" height="1473" alt="Balcão da recepção da DenttMaster, com a placa da clínica e poltronas">
+        <svg class="facet" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 100 0M25 100 100 25 81 81ZM100 25 100 62 81 81ZM81 81 63 100 25 100" fill="none" stroke="currentColor" stroke-width=".65"/></svg>
+      </div>
+      <div class="welcome">
+        <div><p class="label">A clínica</p><h2>Pode <em>entrar.</em></h2>
+        <p>Recepção ampla e atendimento humanizado, do jeito que a DenttMaster faz desde 2004.</p></div>
+        <div class="seat"><img src="img/03-sala-espera.jpg" alt="Sofás e poltronas da sala de espera" width="1080" height="1373"></div>
+      </div>
+    </section>
+    <section class="office">
+      <div class="office-content wrap">
+        <div>
+          <p class="label">Consultório</p>
+          <h2>Onde o sorriso <em>ganha forma.</em></h2>
+          <p>Conte o que incomoda no seu sorriso e marque uma avaliação.</p>
+        </div>
+        <div class="pictures">
+          <div class="wide"><img src="img/05-consultorio-amplo.jpg" alt="Vista ampla do consultório com cadeira azul e bancada preta" width="1080" height="1517"></div>
+          <div class="detail"><img src="img/04-consultorio.jpg" alt="Cadeira odontológica e refletor ao lado da janela" width="1080" height="1534"></div>
+        </div>
+      </div>
+    </section>
+    <section class="paper" id="local">
+      <div class="where wrap">
+        <header><p class="label">Onde estamos</p>
+        <h2>Procure o letreiro preto, <em>em cima do supermercado.</em></h2></header>
+        <div class="facade"><img src="img/06-fachada.jpg" width="632" height="1024" alt="Letreiro preto da DenttMaster acima do supermercado na Rua João Fernandes da Gama"></div>
+        <div class="info">
+          <address><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>R. João Fernandes da Gama, 419<br>Ribeira do Pombal, BA</span></address>
+          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg><span>Segunda a sexta, 8h às 12h e 14h às 18h.<br>Sábado, 8h às 12h.</span></p>
+          <a class="button route" href="https://www.google.com/maps/place/DenttMaster+Odontologia+Avan%C3%A7ada+-+Pombal/@-10.8401624,-38.5375059,17z/data=!3m1!4b1!4m6!3m5!1s0x711f0f2c3b175b9:0x88c58b4832ec8224!8m2!3d-10.8401624!4d-38.5375059!16s%2Fg%2F11c61mjkjh" target="_blank" rel="noopener">Traçar rota <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="close wrap">
+      <h2>O próximo sorriso <em>pode ser o seu.</em></h2>
+      <a class="button" href="https://wa.me/5575998947930?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar minha avaliação</a>
+    </section>
+  </main>
+  <footer>
+    <div class="bottom wrap">
+      <a href="#inicio" class="brand" aria-label="DenttMaster Odontologia Avançada, início">
+        <svg class="gem" aria-hidden="true"><use href="#gem"/></svg>
+        <span class="plate"><img src="img/00-logo-nome.png" alt="DenttMaster Odontologia Avançada"></span>
+      </a>
+      <a class="insta" href="https://www.instagram.com/denttmaster.pombal/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@denttmaster.pombal</a>
+      <a class="up" href="#inicio" aria-label="Voltar ao topo"><span>Voltar ao topo</span><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M12 22V2M3 11l9-9 9 9"/></svg></a>
+    </div>
+    <p class="notice">Prévia criada por <strong>IAcuca</strong> para apresentação. Não é o site oficial.</p>
+  </footer>
+  <div class="dock"><a class="button" href="https://wa.me/5575998947930?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar minha avaliação</a></div>
+  <script>
+    const menu = document.querySelector('.mobile-nav');
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

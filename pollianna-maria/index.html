@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Pollianna Maria | Estética Avançada em Ribeira do Pombal</title>
+  <meta name="description" content="Conheça os cuidados de estética avançada de Pollianna Maria em Ribeira do Pombal, BA. Atendimento no Centro Odontomédico, na Av. Evência Brito, 220, 2º andar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Mulish:wght@300;600&amp;display=swap">
+  <style>
+    :root {
+      --ivory:#f4f0ea;
+      --coffee:#2e2420;
+      --caramel:#8a4520;
+      --copper:#a8704a;
+      --peach:#e6b695;
+      --taupe:#8d837a;
+      --display:"Marcellus","Times New Roman",serif;
+      --gutter:clamp(21px,6vw,112px);
+      --dock:calc(76px + env(safe-area-inset-bottom,0px));
+    }
+    * {box-sizing:border-box}
+    html {scroll-padding-bottom:var(--dock)}
+    body,h1,h2,h3,p,figure,blockquote,ul {margin:0}
+    body {color:var(--coffee);background:var(--ivory);font:300 16px/1.55 "Mulish",Arial,sans-serif;padding-bottom:var(--dock)}
+    h1,h2,h3,blockquote {font-family:var(--display);font-weight:400;line-height:1.02;letter-spacing:-.035em}
+    a {color:inherit;text-decoration:none}
+    button {font:inherit;background:transparent;border:0;color:inherit;cursor:pointer}
+    :focus-visible {outline:3px solid currentColor;outline-offset:5px}
+    img,svg {display:block}
+    img {width:100%;height:100%;object-fit:cover}
+    svg {width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .library {position:absolute;width:0;height:0;pointer-events:none}
+    .wrap {width:min(calc(100% - 2 * var(--gutter)),1400px);margin-inline:auto}
+    .preview {padding:6px 6px;text-align:center;background:var(--coffee);color:var(--ivory);font-weight:600;font-size:clamp(12px,3.05vw,13px);line-height:1.45;text-wrap:balance}
+    .masthead {position:relative;z-index:3;border-bottom:1px solid #a8704a45}
+    .masthead .wrap,.nav,.brand,.button,.rating,.stars,.eyebrow,.credit,.social,.back {display:flex;align-items:center}
+    .masthead .wrap {justify-content:space-between;flex-wrap:wrap;min-height:68px}
+    .brand {flex-direction:column;gap:7px;font:400 clamp(18px,5.25vw,25px)/1 var(--display);letter-spacing:.105em;text-transform:uppercase;white-space:nowrap}
+    .brand span {font-size:.475em;letter-spacing:.335em;margin-left:.25em}
+    .menu {padding:10px 0 10px 12px;display:none}
+    .menu svg {width:30px;height:28px;stroke-width:1.3}
+    .menu[aria-expanded=true] path {d:path("M3 3L21 21 M3 21L21 3")}
+    .nav {font-weight:600;gap:16px 24px;flex-wrap:wrap;width:100%;padding:16px 0 24px}
+    .ready .menu {display:block}
+    .ready .menu[aria-expanded=false]+.nav {display:none}
+    .nav a {display:flex;align-items:center;gap:12px}
+    .nav svg,.back svg {width:18px;height:18px}
+    .button {justify-content:center;gap:12px;font-weight:600;font-size:16px;line-height:1.3;min-height:54px;padding:14px 23px;border:1px solid transparent;border-radius:3px}
+    .primary {background:var(--caramel);color:#fffaf5}
+    .primary svg {width:22px;height:22px;fill:currentColor;stroke:none}
+    .button:focus-visible {outline-color:var(--copper)}
+    .dock {position:fixed;bottom:0;left:0;right:0;z-index:5;padding:10px 16px calc(11px + env(safe-area-inset-bottom,0px));border-top:1px solid #a8704a44;background:var(--ivory)}
+    .hero {display:grid;position:relative;isolation:isolate}
+    .showcase {position:relative;margin:12px 9vw 0}
+    .entrance {aspect-ratio:4/5;overflow:clip;position:relative}
+    .entrance img {position:absolute;width:114%;height:auto;left:-11%;top:-29.95%}
+    .portrait {position:absolute;right:-6%;top:2%;width:29%;aspect-ratio:4/5;border:5px solid var(--ivory);border-radius:50% 50% 0 0 / 40% 40% 0 0;overflow:clip}
+    .portrait img {object-position:46% 50%;transform:scale(1.1);transform-origin:50% 20%}
+    .intro {text-align:center;position:relative;display:flex;align-items:center;justify-content:center}
+    .copy {position:relative;width:100%;padding:60px 0 78px;isolation:isolate}
+    .frame {position:absolute;color:var(--copper);pointer-events:none;width:100%;height:100%;left:0;top:0;stroke-width:1.1}
+    .copy .frame {opacity:.46;z-index:-1;width:98%;left:1%;height:calc(100% - 30px);top:15px}
+    .eyebrow {font-size:clamp(10px,2.65vw,12px);font-weight:600;letter-spacing:.15em;line-height:1.55;text-transform:uppercase;gap:15px}
+    .hero .eyebrow {justify-content:center;color:var(--caramel);letter-spacing:.125em;margin-inline:auto;width:fit-content;max-width:93%;text-wrap:balance}
+    h1 {font-size:clamp(54px,16vw,90px);line-height:.99;margin:14px auto 20px;letter-spacing:-.035em}
+    h1 span {display:block;color:var(--caramel)}
+    .lead {font-size:clamp(16px,3.8vw,19px);width:76%;max-width:37ch;margin:0 auto;line-height:1.55;text-wrap:balance}
+    .hero .primary,.location .primary {display:none}
+    .rating {justify-content:center;gap:9px;font-size:16px;font-weight:600;margin:21px auto 0;flex-wrap:wrap;width:fit-content;text-wrap:balance}
+    .hero .eyebrow,.rating>span:last-child {background:var(--ivory);box-shadow:0 0 0 6px var(--ivory)}
+    .stars {gap:3px;color:var(--caramel)}
+    .stars svg {fill:currentColor;stroke:none;width:15px;height:15px}
+    .rating .stars {width:100%;justify-content:center}
+    .care {color:var(--ivory);background:var(--coffee);padding:64px 0 58px}
+    .care-grid {display:grid;gap:30px}
+    h2 {font-size:clamp(48px,11vw,76px)}
+    .care h2 span {color:var(--peach)}
+    .treatment {aspect-ratio:4/5;position:relative;overflow:clip}
+    .treatment img {object-position:50% 26.9%}
+    .catalog {display:grid;gap:25px}
+    .group {border-top:1px solid #e6b69566;padding-top:20px}
+    .group h3 {font-size:clamp(33px,7vw,44px);display:flex;align-items:center;justify-content:space-between;gap:10px;letter-spacing:-.035em}
+    .group h3 svg {width:37px;height:37px;color:var(--peach);stroke-width:1.2}
+    .group ul {list-style:none;padding:0;margin-top:14px;line-height:1.7}
+    .note {color:#e7ceba;border-top:1px solid #e6b69566;padding-top:20px}
+    .bio {background:#c9c7c5}
+    .bio-layout {display:grid;max-width:1700px;margin:auto}
+    .bio-text {position:relative;margin:0 var(--gutter);padding-top:62px}
+    .bio-text .eyebrow:before,.credit:before {content:"";height:1px;width:42px;background:currentColor}
+    .bio-text h2 {font-size:clamp(48px,12vw,108px);margin:22px 0}
+    .bio-text p:last-child {font-size:clamp(17px,2.1vw,21px);line-height:1.6;max-width:35ch}
+    .studio {position:relative;margin-top:20px}
+    .studio>img {height:auto;mask-image:linear-gradient(transparent,#000 2%)}
+    .book {position:absolute;right:var(--gutter);width:30%;aspect-ratio:1;top:9%}
+    .proof {display:grid;align-items:center;padding:60px 0 70px;gap:30px}
+    .score {position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;justify-self:center;width:min(100%,350px);aspect-ratio:1.1;gap:10px}
+    .score h2 {font-size:clamp(92px,24vw,124px);color:var(--caramel);line-height:1.02;margin-bottom:12px}
+    .score p {font-weight:600}
+    .score .stars svg {width:19px;height:19px}
+    .review {text-align:center}
+    blockquote {font-size:clamp(32px,6.9vw,56px);line-height:1.18;letter-spacing:-.04em;text-wrap:balance}
+    .credit {margin-top:25px;justify-content:center;font-weight:600;color:var(--caramel);gap:15px}
+    .location {background:var(--caramel);color:var(--ivory)}
+    .location-grid {padding:62px 0;display:grid;gap:32px}
+    .location h2 {max-width:8em;font-size:clamp(58px,12.4vw,106px);line-height:1.03}
+    .details {display:grid;align-content:center;gap:23px}
+    .details p,.details address {display:flex;gap:16px;font-size:clamp(16px,1.45vw,21px);font-style:normal}
+    .details svg {margin-top:3px;stroke-width:1.4}
+    .actions {display:flex;flex-wrap:wrap;gap:14px;padding-top:5px}
+    .route {color:var(--ivory);border-color:#f4f0eab3}
+    .route svg {margin-top:0;width:18px}
+    footer {background:var(--coffee);color:var(--ivory)}
+    .foot {display:flex;flex-direction:column;align-items:center;gap:32px;padding:42px 0}
+    .sign,.monogram {display:flex;align-items:center;justify-content:center}
+    .sign {flex-direction:column;gap:16px}
+    .monogram {position:relative;width:86px;height:92px;font:400 37px/1 var(--display);color:var(--peach);letter-spacing:-.12em;padding-right:6px}
+    .monogram .frame {color:var(--peach);stroke-width:3}
+    .monogram small {font-size:.75em;transform:translateY(4px)}
+    .social,.back {gap:10px;font-weight:600}
+    .back svg {transform:rotate(-45deg)}
+    @media (max-width:559px) and (max-height:790px) {
+      .showcase {width:min(82vw,294px);margin-inline:auto}
+    }
+    @media (max-width:360px) {
+      .hero .eyebrow {max-width:25ch}
+      .button {padding-inline:14px}
+      .score {aspect-ratio:.92}
+    }
+    @media (min-width:560px) and (max-width:900px) {
+      .hero {grid-template-columns:1fr 1fr;align-items:center;padding:40px 0}
+      .showcase {grid-column:2;grid-row:1;margin:0 5vw 0 0}
+      .intro {grid-area:1/1}
+      .hero .eyebrow {max-width:32ch;margin:auto}
+      h1 {font-size:7.95vw}
+      .copy .frame {width:100%;left:0}
+      .care-grid {grid-template-columns:1fr 1fr;align-items:start}
+      .care h2,.note {grid-column:1/-1}
+      .catalog {grid-row:2/4;grid-column:2}
+      .studio {width:85%;margin-inline:auto}
+    }
+    @media (min-width:700px) {
+      .proof,.location-grid {grid-template-columns:4fr 6fr;gap:7vw;padding-block:85px}
+      .score {width:100%;aspect-ratio:1.05}
+      .score h2 {font-size:clamp(86px,10vw,160px)}
+      .review {text-align:left}
+      .credit {justify-content:start}
+      .foot {flex-direction:row;justify-content:space-between;flex-wrap:wrap}
+    }
+    @media (min-width:901px) {
+      html {scroll-padding-bottom:0}
+      body {padding-bottom:0}
+      .dock,.ready .menu {display:none}
+      .masthead .wrap {min-height:clamp(84px,7.2vw,112px)}
+      .nav,.ready .menu[aria-expanded=false]+.nav {display:flex;gap:clamp(20px,3.2vw,64px);width:auto;padding:0}
+      .nav a:last-child {border:1px solid var(--copper);border-radius:3px;padding:11px 20px}
+      .brand {font-size:clamp(20px,1.83vw,31px)}
+      .hero {grid-template-columns:46% 54%;max-width:1900px;margin-inline:auto}
+      .intro {grid-area:1/1;min-height:clamp(626px,54vw,1010px)}
+      .showcase {margin:0;grid-area:1/2}
+      .entrance {position:absolute;inset:0;aspect-ratio:auto}
+      .entrance img {width:100%;left:0;top:0;height:auto;margin-top:-32.8%}
+      .portrait {right:auto;top:auto;left:-10%;bottom:6.1%;width:26%;border-width:clamp(6px,.6vw,10px)}
+      .copy {padding:clamp(79px,7.65vw,124px) 0;right:1.4%}
+      .copy .frame {width:98%;left:1%;top:0;height:100%}
+      .hero .eyebrow {font-size:clamp(10px,.89vw,14px);letter-spacing:.15em}
+      h1 {font-size:clamp(70px,7.15vw,130px);margin:1.55vw 0 1.9vw}
+      .lead {width:68%;font-size:clamp(17px,1.38vw,23px);max-width:39ch}
+      .hero .primary,.location .primary {display:flex}
+      .hero .primary {margin:clamp(22px,2.2vw,40px) auto 0;width:fit-content;padding-inline:29px}
+      .rating {margin-top:21px;background:var(--ivory);box-shadow:0 0 0 5px var(--ivory)}
+      .rating .stars {width:auto}
+      .care {padding:clamp(80px,8vw,146px) 0}
+      .care-grid {grid-template-columns:42% 1fr;grid-template-rows:auto auto auto;column-gap:6.1%;row-gap:clamp(24px,2.5vw,46px);align-items:center}
+      .care h2 {font-size:clamp(45px,4.13vw,69px);align-self:end}
+      .treatment {grid-area:1/1/4/2;width:100%}
+      .catalog {grid-template-columns:1fr 1.17fr;gap:clamp(24px,2.4vw,45px) 7%}
+      .group h3 {font-size:clamp(33px,3.1vw,52px)}
+      .group:nth-child(3) h3,.group:nth-child(4) h3 {font-size:clamp(29px,2.58vw,44px)}
+      .group ul {font-size:clamp(16px,1.27vw,20px)}
+      .note {align-self:start}
+      .bio-layout {grid-template-columns:53% 47%;position:relative}
+      .bio-text {grid-area:1/2;align-self:center;margin:0 5vw 0 2vw;padding:7vw 0}
+      .bio-text h2 {font-size:clamp(64px,6.9vw,117px);max-width:7em;margin:2.2vw 0}
+      .bio-text p:last-child {max-width:30ch;width:90%}
+      .studio {grid-area:1/1;position:static;margin:0;align-self:end}
+      .studio>img {mask-image:linear-gradient(to right,black 75%,transparent),linear-gradient(transparent,#000 2%);mask-composite:intersect}
+      .book {width:15.5%;top:auto;bottom:9%;right:51.3%}
+      .proof {padding-block:clamp(86px,8.5vw,150px);grid-template-columns:39% 1fr;gap:7%}
+      .score {width:95%;aspect-ratio:1.12}
+      .score p {font-size:clamp(16px,1.4vw,22px)}
+      blockquote {font-size:clamp(38px,3.65vw,63px);max-width:25ch}
+      .location-grid {grid-template-columns:46% 1fr;gap:4%;padding-block:clamp(84px,8vw,145px)}
+      .location h2 {font-size:clamp(72px,7.1vw,117px);max-width:6.2em;align-self:center}
+      .location .primary {background:var(--ivory);color:var(--caramel)}
+      .sign {flex-direction:row;gap:22px}
+      .foot {padding-block:50px}
+      .foot .brand {font-size:clamp(19px,1.65vw,26px)}
+    }
+    @media (min-width:901px) and (max-width:1100px) {
+      .intro {min-height:580px}
+      .hero {grid-template-columns:47% 53%}
+      .rating {flex-direction:column;gap:6px}
+      .lead {width:73%}
+      .copy {padding-block:80px}
+      .portrait {width:24%;left:-7%}
+      .care-grid {grid-template-columns:39% 1fr;column-gap:5%}
+      .catalog {gap:24px}
+      .group h3 svg {width:31px}
+      .actions .button {padding-inline:14px;gap:8px}
+    }
+    @media (min-width:1101px) and (max-width:1240px) {
+      .rating {flex-direction:column;gap:6px}
+    }
+    @media (min-width:901px) and (max-height:760px), (min-width:1450px) and (max-height:935px) {
+      .copy {align-self:flex-start;padding-block:clamp(74px,6.9vw,94px)}
+      h1 {font-size:clamp(68px,6.95vw,103px);margin-block:18px}
+      .hero .primary {margin-top:22px}
+    }
+    @media (max-width:1100px) {
+      .copy .frame {mask-image:linear-gradient(black 17%,transparent 26%,transparent 38%,black 49%)}
+    }
+    @media (hover:hover) {
+      .nav a:hover,.rating:hover {color:var(--caramel)}
+      .nav a:last-child:hover,.primary:hover {background:var(--coffee);color:var(--ivory)}
+      .route:hover,.location .primary:hover {background:var(--coffee);border-color:var(--coffee);color:var(--ivory)}
+      .social:hover,.back:hover {color:var(--peach)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      html {scroll-behavior:smooth}
+      a {transition:color .2s,background-color .2s,border-color .2s}
+    }
+  </style>
+</head>
+<body id="inicio">
+  <svg aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <path id="volute" d="M0 26C26 24 61 52 85 37C105 25 91 5 76 13C67 18 71 30 78 26M16 20C33 12 52 34 62 19C66 12 55 9 55 16M24 17Q40 8 49 13M0 31C38 31 67 65 99 42"/>
+      <g id="fleur">
+        <use href="#volute"/><use href="#volute" transform="scale(-1 1)"/>
+        <path fill="currentColor" stroke="none" d="M0 25C-2 16-13 15 0 0C13 15 2 16 0 25M-2 26Q-12 11-20 23Q-12 20-2 26M2 26Q12 11 20 23Q12 20 2 26M0 42L-4 33L0 29L4 33Z"/>
+        <circle cx="-82" cy="49" r="1.6" fill="currentColor"/><circle cx="82" cy="49" r="1.6" fill="currentColor"/>
+      </g>
+      <symbol id="oval" viewBox="0 0 510 560" preserveAspectRatio="none">
+        <path d="M191 41C-50 105-50 455 191 519M319 41C560 105 560 455 319 519"/>
+        <path d="M180 50C-36 120-36 440 180 510M330 50C546 120 546 440 330 510" stroke-width=".75"/>
+        <use href="#fleur" transform="translate(255 2)"/><use href="#fleur" transform="translate(255 558) rotate(180)"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.35 6.98L23 9.1l-5.5 5.38 1.3 7.62-6.8-3.6-6.8 3.6 1.3-7.62L1 9.1l7.65-1.12Z"/></symbol>
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" d="M12 1a10.91 10.91 0 0 0-9.48 16.3L1 23l5.82-1.52A10.92 10.92 0 1 0 12 1Zm0 1.9a9.03 9.03 0 1 1-4.6 16.8l-.34-.2-3.37.88.91-3.29-.22-.36A9.03 9.03 0 0 1 12 2.9Z"/>
+        <path d="M8.6 6.8c-.36 0-.73.14-1.03.46-.38.42-1.2 1.18-1.2 2.7 0 1.55 1.19 3.07 1.36 3.28.15.2 2.24 3.52 5.63 4.58 2.8.9 4.1-.38 4.43-1.06.3-.65.3-1.23.21-1.36-.1-.17-.31-.23-.63-.4l-2.19-1.04c-.26-.1-.49-.14-.69.16-.22.31-.81 1.04-1 1.24-.19.21-.39.24-.72.08-1.78-.86-2.8-1.9-3.58-3.26-.17-.28.01-.45.18-.63.57-.62.93-1.04.74-1.55l-.94-2.33c-.2-.54-.4-.87-.57-.87Z"/>
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.3"/></symbol>
+      <symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.5" r=".6" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+  <p class="preview">Prévia criada por IAcuca para apresentação. Não é o site oficial.</p>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#inicio">Pollianna Maria<span>Estética Avançada</span></a>
+      <button type="button" class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu de navegação">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 8L23 8 M6 16L23 16"/></svg>
+      </button>
+      <nav class="nav" id="links" aria-label="Principal">
+        <a href="#cuidados">Cuidados</a>
+        <a href="#pollianna">Quem assina</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#localizacao">Como chegar <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <div class="showcase">
+        <figure class="entrance"><img src="img/03-clinica-vidro-logo.jpg" width="1125" height="2000" fetchpriority="high" alt="Porta de vidro da clínica com o monograma Pm e o nome Pollianna Maria Estética Avançada."></figure>
+        <figure class="portrait"><img src="img/06-pollianna-vermelho-aparelho.jpg" width="1080" height="1080" alt="Pollianna de vermelho demonstrando um aparelho com um ponto de luz na mão."></figure>
+      </div>
+      <div class="intro">
+        <div class="copy">
+          <svg class="frame" aria-hidden="true"><use href="#oval" width="100%" height="100%"/></svg>
+          <p class="eyebrow">Estética avançada em Ribeira do Pombal</p>
+          <h1 id="titulo">Beleza com <span>assinatura.</span></h1>
+          <p class="lead">Pollianna Maria atende no Centro Odontomédico, 2º andar, na Av. Evência Brito.</p>
+          <a class="button primary" href="https://wa.me/5575999350072?text=Oi%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          <a href="#avaliacoes" class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span>5,0 &nbsp;·&nbsp; 88 avaliações no Google</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="cuidados" class="care" aria-labelledby="titulo-cuidados">
+      <div class="wrap care-grid">
+        <h2 id="titulo-cuidados">Escolha o seu <span>cuidado.</span></h2>
+        <figure class="treatment"><img src="img/02-pollianna-atendendo.jpg" width="720" height="1280" alt="Pollianna Maria de óculos e luvas durante um atendimento na clínica."></figure>
+        <div class="catalog">
+          <div class="group">
+            <h3>Rosto
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 37q4-5 2-11C2 16 10 3 22 4q10 1 9 11l3 6-4 1-.5 7q-.5 4-10 0M23 16q2 2 5 0M24 31v6M20 8Q16 18 7 18"/></svg>
+            </h3>
+            <ul><li>Limpeza de pele</li><li>Melasma</li><li>Harmonização facial</li><li>Toxina botulínica</li></ul>
+          </div>
+          <div class="group">
+            <h3>Firmeza
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 13Q10 31 30 33M11 11Q14 26 32 28M15 8Q20 22 34 23M29 3q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8Z"/></svg>
+            </h3>
+            <ul><li>Bioestimulador de colágeno</li><li>Ultraformer III</li><li>Lavieen</li><li>Jato de plasma</li></ul>
+          </div>
+          <div class="group">
+            <h3>Contorno
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 3c7 13-6 15-3 34M29 3c-7 13 6 15 3 34M9 22q10 0 12 15M31 22q-10 0-12 15M20 16v2"/></svg>
+            </h3>
+            <ul><li>Lipo de papada</li><li>Gordura localizada</li><li>Celulite</li></ul>
+          </div>
+          <div class="group">
+            <h3>Cabelo
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M23 3C3 9 24 25 4 33M28 4C10 13 29 28 9 35M33 6C16 16 36 28 15 37M36 12C26 19 40 29 24 36"/></svg>
+            </h3>
+            <ul><li>Cuidado capilar</li></ul>
+          </div>
+        </div>
+        <p class="note">Cada indicação depende de avaliação.</p>
+      </div>
+    </section>
+    <section class="bio" id="pollianna" aria-labelledby="nome">
+      <div class="bio-layout">
+        <div class="bio-text">
+          <p class="eyebrow">Quem assina</p>
+          <h2 id="nome">Pollianna Maria</h2>
+          <p>O nome na porta é o de quem cuida de você. Estética avançada em Ribeira do Pombal.</p>
+        </div>
+        <div class="studio">
+          <img src="img/01-pollianna-poltrona.jpg" width="1080" height="1080" alt="Pollianna Maria vestida de branco, sentada em uma poltrona caramelo.">
+          <figure class="book"><img src="img/05-pollianna-livro.jpg" width="852" height="852" alt="Pollianna sorrindo enquanto lê o livro Full Face."></figure>
+        </div>
+      </div>
+    </section>
+    <section class="proof wrap" id="avaliacoes" aria-label="Avaliações no Google">
+      <div class="score">
+        <svg class="frame" aria-hidden="true"><use href="#oval" width="100%" height="100%"/></svg>
+        <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+        <h2>5,0</h2>
+        <p>88 avaliações no Google</p>
+      </div>
+      <figure class="review">
+        <blockquote>“Atendimento muito humanizado, com bastante coerência. Super indico !”</blockquote>
+        <figcaption class="credit">Flávia Moraes, no Google</figcaption>
+      </figure>
+    </section>
+    <section class="location" id="localizacao" aria-labelledby="andar">
+      <div class="wrap location-grid">
+        <h2 id="andar">Suba ao <br>2º andar.</h2>
+        <div class="details">
+          <address><svg aria-hidden="true"><use href="#pin"/></svg><span>Av. Evência Brito, 220<br>Centro Odontomédico, 2º andar<br>Ribeira do Pombal/BA</span></address>
+          <p><svg aria-hidden="true"><use href="#clock"/></svg>Segunda a sexta, 8h às 18h</p>
+          <div class="actions">
+            <a class="button route" href="https://www.google.com/maps/place/Pollianna+Maria+Est%C3%A9tica+Avan%C3%A7ada/@-10.8365997,-38.5357653,17z/data=!4m6!3m5!1s0x711f100783c50c7:0xc2f089391587cf86!8m2!3d-10.8365997!4d-38.5357653!16s%2Fg%2F11yy_246gz" target="_blank" rel="noopener noreferrer">Traçar rota <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button primary" href="https://wa.me/5575999350072?text=Oi%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div class="sign">
+        <span class="monogram" aria-hidden="true"><svg class="frame"><use href="#oval" width="100%" height="100%"/></svg>P<small>m</small></span>
+        <a class="brand" href="#inicio">Pollianna Maria<span>Estética Avançada</span></a>
+      </div>
+      <a class="social" href="https://www.instagram.com/pm_esteticaavancada/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#ig"/></svg>@pm_esteticaavancada</a>
+      <a class="back" href="#inicio">Voltar ao início <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <div class="dock"><a class="button primary" href="https://wa.me/5575999350072?text=Oi%21%20Vi%20a%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a></div>
+  <script>
+    const menu = document.querySelector('.menu');
+    const links = document.querySelector('.nav');
+    const setMenu = open => menu.setAttribute('aria-expanded', String(open));
+    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    links.addEventListener('click', event => {
+      if (event.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+    document.documentElement.classList.add('ready');
+  </script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1a3c78">
+<title>AtivaClin | Pilates e fisioterapia em Ribeira do Pombal, BA</title>
+<meta name="description" content="Pilates, fisioterapia, nutrição e massoterapia na AtivaClin em Ribeira do Pombal. Veja os horários, saiba como chegar e agende uma aula experimental.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,24,400;1,48,450&amp;family=Sora:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#1a3c78;--marinho:#102d5d;--agua:#229c9c;--petroleo:#087775;--claro:#80e4d8;
+  --parede:#4a9484;--luz:#a6e27a;--gelo:#f7f8f7;--cinza:#e9eceb;--menta:#dff3ef;
+  --serif:Newsreader,Georgia,serif;--gutter:5%;--gap:12px;--space:clamp(60px,7.1vw,110px);
+  --bar:calc(78px + env(safe-area-inset-bottom,0px));
+}
+*{box-sizing:border-box}
+html{scroll-padding-block:20px calc(var(--bar) + 18px)}
+body{margin:0;background:var(--gelo);color:var(--azul);font:400 16px/1.5 Sora,Arial,sans-serif;padding-bottom:var(--bar);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.06;letter-spacing:-.055em}
+h2{font-size:clamp(36px,4.4vw,68px);font-weight:700}
+em{font:italic 450 1.12em/.94 var(--serif);letter-spacing:-.045em;color:var(--petroleo)}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;border:0;background:none;padding:0;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b06a34;outline-offset:4px;box-shadow:0 0 0 4px #fff}
+img{display:block;width:100%;height:auto}
+svg{display:block;flex:none;width:1.4em;height:1.4em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.icons{position:absolute;width:0;height:0}
+.wrap{width:calc(100% - 2 * var(--gutter));max-width:1376px;margin-inline:auto}
+.preview{text-align:center;background:var(--marinho);color:#fff;padding:8px 10px;font:400 12px/1.4 Arial,sans-serif;letter-spacing:.005em}
+.preview strong{font-weight:700}
+header{position:relative;z-index:4}
+.top,.nav,.brand,.cta,.tag,.rating,.stars,.route,.social,.footer-row,.menu summary{display:flex;align-items:center}
+.top{min-height:78px;justify-content:space-between;gap:16px}
+.brand{font-size:29px;font-weight:800;letter-spacing:-.075em;line-height:1;gap:7px}
+.brand b{font-weight:inherit;color:#107f7d}
+.brand img{width:39px;height:35px;object-fit:none;object-position:49.55% 32.2%;filter:contrast(1.25);mix-blend-mode:multiply;clip-path:ellipse(50% 50%)}
+.nav{display:none}
+.nav a,.menu nav a,.social a{font-size:14px;letter-spacing:-.025em;font-weight:600}
+.nav a:hover,.menu nav a:hover,.social a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--agua)}
+.menu summary{list-style:none;min-height:44px;gap:10px;font-weight:600;font-size:14px;cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] summary svg{transform:rotate(90deg)}
+.menu nav{position:absolute;left:0;right:0;top:100%;background:var(--gelo);box-shadow:0 18px 22px #102d5d15;padding:0 var(--gutter) 16px}
+.menu nav a{display:block;padding:13px 0;border-top:1px solid #1a3c781f;font-size:16px}
+.cta{justify-content:center;gap:10px;min-height:51px;background:var(--azul);color:white;padding:13px 22px;font-size:14px;font-weight:600;letter-spacing:-.02em;border-radius:99px;line-height:1.35;text-align:center}
+.cta svg{width:22px;height:22px}
+.cta.light{background:#fff;color:var(--azul)}
+.dock{position:fixed;inset:auto 0 0;background:#f7f8f7fa;z-index:5;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 18px #102d5d12}
+.dock .cta{min-height:54px}
+.top .cta,.visit .cta,.finish .cta{display:none}
+.tag{gap:10px;font-size:11px;letter-spacing:.15em;font-weight:700;text-transform:uppercase;line-height:1.4;color:var(--petroleo);margin-bottom:16px}
+.tag svg{width:25px;height:25px}
+.panel{position:relative;isolation:isolate;color:white;--curve:clamp(77px,9vw,146px);border-top-left-radius:var(--curve)}
+.panel::before,.panel::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1}
+.panel::before{inset:-5px 15% 10% -6px;background:var(--luz);border-top-left-radius:calc(var(--curve) + 6px);filter:blur(9px);mask-image:radial-gradient(ellipse 340px 350px at top left,#000 36%,transparent 98%);z-index:-2}
+.panel::after{background:var(--azul)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);grid-template-areas:"title" "photo" "rating";margin-top:8px}
+.hero-copy{grid-area:title;padding:34px 8.5% 29px}
+.city{display:flex;align-items:center;gap:8px;color:#f7f8f7;letter-spacing:.155em;font-size:10px;font-weight:600;line-height:1.3;text-transform:uppercase;margin:0 0 19px 8px}
+.city svg{color:var(--claro);width:17px;height:17px;stroke-width:2}
+h1{font-size:clamp(46px,15.2vw,81px);font-weight:800;line-height:.99;letter-spacing:-.059em}
+h1 span{color:var(--claro)}
+.hero-copy p{font:400 clamp(19px,5.25vw,23px)/1.24 var(--serif);margin-top:19px;letter-spacing:-.015em;max-width:22em;text-wrap:balance}
+.feature{grid-area:photo;position:relative;isolation:isolate;background:#d9d9d8;aspect-ratio:4/5}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;filter:brightness(1.1) contrast(1.025)}
+.feature img{object-position:51% 50%}
+.feature:after,.service.photo:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#081829cc,transparent 30%)}
+.feature figcaption{position:absolute;inset:auto 6% 5%;display:flex;align-items:center;justify-content:space-between;color:white}
+.caption{display:flex;align-items:center;gap:13px;font:italic 450 22px/1 var(--serif);letter-spacing:-.02em}
+.caption:before{content:"";width:34px;border-top:2px solid var(--claro)}
+.zoom,.close{display:grid;place-items:center;width:46px;height:46px;color:white;background:#102d5d42;border:1px solid #ffffffa8;border-radius:50%;backdrop-filter:blur(8px)}
+.zoom[hidden]{display:none}
+.zoom svg{width:20px;height:20px}
+dialog{max-width:94vw;max-height:none;width:fit-content;padding:0;border:0;background:transparent;overflow:visible}
+dialog::backdrop{background:#071a36e8}
+dialog img{max-width:94vw;max-height:min(82vh,1050px);width:auto;object-fit:contain}
+.close{position:absolute;right:14px;top:14px;background:var(--marinho)}
+.rating{grid-area:rating;min-width:0;gap:5%;background:var(--menta);padding:21px 7%;line-height:1.1}
+.rating strong{font-size:clamp(41px,12vw,60px);font-weight:700;letter-spacing:-.075em}
+.stars{gap:4px;color:var(--petroleo);margin-bottom:8px}
+.stars svg{width:17px;height:17px;fill:currentColor;stroke:none}
+.reviews{font:400 clamp(16px,4.45vw,21px)/1.1 var(--serif);letter-spacing:-.015em}
+.rating>svg{margin-left:auto;width:21px;height:21px}
+.services{padding-block:var(--space)}
+.services h2{max-width:16em;text-wrap:balance}
+.shelf{margin-top:clamp(26px,3vw,45px);display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
+.service{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(16px,2.4vw,39px);color:white;overflow:clip}
+.service.photo{grid-column:1/-1;aspect-ratio:4/3;padding:7%}
+.service.photo:after{background:linear-gradient(180deg,#051933b8,transparent 33%,transparent 42%,#071a36ed)}
+.service small{display:flex;align-items:center;gap:11px;font-size:13px;font-weight:600;letter-spacing:.05em}
+.service small:after{content:"";display:block;width:34px;height:1px;background:currentColor;opacity:.8}
+.service h3{font-size:clamp(20px,5.4vw,36px);font-weight:600}
+.service p{font:400 clamp(19px,1.75vw,25px)/1.15 var(--serif);margin-top:9px}
+.photo h3{font-size:clamp(32px,5vw,68px)}
+.therapy,.nutrition{background:var(--azul);min-height:clamp(147px,35vw,215px)}
+.nutrition{background:#107d7c}
+.therapy:after,.nutrition:after{content:"";position:absolute;width:85%;aspect-ratio:1;top:-48%;right:-27%;border:1px solid #ffffff38;border-radius:50%;box-shadow:0 0 0 14px #ffffff0a,0 0 0 28px #ffffff0a,0 0 0 42px #ffffff0a;z-index:-1}
+.nutrition:after{border-radius:42% 58% 70% 30%;transform:rotate(-26deg);top:-52%;right:-23%}
+.service.room{aspect-ratio:4/5}
+.room img{object-position:43% 50%}
+.program{background:var(--cinza)}
+.classes{padding:46px 8% 42px;display:grid;align-items:center;gap:24px}
+.classes .tag,.visit .tag{color:white}
+.classes .tag svg{color:var(--claro)}
+.classes p{position:relative;font-size:clamp(27px,3.55vw,54px);line-height:1.18;font-weight:500;letter-spacing:-.048em;text-wrap:balance}
+.classes em,.finish em{color:var(--claro)}
+.motif{position:absolute;right:0;bottom:0;width:52%;height:100%;overflow:clip;pointer-events:none;z-index:0}
+.motif svg{position:absolute;right:-12%;top:50%;transform:translateY(-50%);width:85%;height:auto;opacity:.075;fill:currentColor;stroke:none}
+.hours{padding-block:var(--space);display:grid;gap:32px;align-items:center}
+.hours h2{font-size:clamp(30px,3.1vw,51px)}
+.digits{display:flex;align-items:center;gap:.17em;font-size:clamp(50px,15.2vw,128px);line-height:1.12;font-weight:700;letter-spacing:-.082em;margin:22px 0 12px}
+.digits svg{width:.9em;height:.9em;color:var(--petroleo);stroke-width:1.35}
+.week{font:italic 450 clamp(26px,3.3vw,52px)/1.2 var(--serif);letter-spacing:-.035em}
+.weekend{margin-top:17px;color:#425572}
+.hours img{aspect-ratio:1;object-fit:cover;object-position:87% center;filter:brightness(1.08)}
+.visit{background:#26695f;color:white;display:grid}
+.invite{padding:44px var(--gutter) 34px}
+.visit img{aspect-ratio:16/9;object-fit:cover;object-position:50% 40%;filter:brightness(1.15)}
+.invite p,.location p{font:400 clamp(21px,2vw,32px)/1.35 var(--serif);letter-spacing:-.02em;margin-top:20px}
+.location{display:grid;align-items:center;gap:32px;padding-block:var(--space)}
+.facade{aspect-ratio:1312/1080;overflow:clip;grid-row:2}
+.facade img{width:121.95122%}
+.location h2{font-size:clamp(34px,3.75vw,61px)}
+.location p{max-width:23em;color:#394d69}
+.route{width:fit-content;gap:11px;margin-top:24px;color:var(--petroleo);font-weight:600;padding:9px 0;border-bottom:1px solid}
+.route svg{width:19px;height:19px}
+.finish{padding:45px 6% 38px;text-align:center}
+.finish h2{font-size:clamp(28px,8.7vw,88px);letter-spacing:-.06em}
+.finish span{color:var(--claro)}
+.footer-row{padding-block:34px;gap:23px;flex-direction:column}
+.social{gap:22px;justify-content:center;flex-wrap:wrap}
+.social a{display:flex;align-items:center;gap:7px;min-height:44px}
+.social svg{color:var(--petroleo)}
+@media(min-width:650px){
+ .hero{grid-template-areas:"title photo" "rating photo";grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-rows:1fr auto}
+ .feature{aspect-ratio:auto;min-height:39vw}
+ .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:4.2vw 3vw 3.1vw}
+ h1{font-size:6.4vw}
+ .city{font-size:clamp(9px,.9vw,13px);margin:0 0 1.6vw 1vw;letter-spacing:.12em}
+ .hero-copy p{font-size:clamp(18px,1.85vw,29px);margin-top:1.7vw}
+ .rating{padding:1.9vw 2.6vw}
+ .rating strong{font-size:4.6vw}
+ .reviews{font-size:clamp(16px,1.5vw,22px)}
+ .stars svg{width:1.34vw;height:1.34vw}
+ .rating>svg{width:18px}
+ .shelf{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr 1fr}
+ .service.room{grid-column:2;grid-row:2/4}
+ .service.photo:not(.room){aspect-ratio:1.9;padding:5%}
+ .classes{padding:6.2vw 6%;grid-template-columns:32fr 60fr;gap:5%}
+ .classes h2{max-width:6em}
+ .hours{grid-template-columns:1.6fr 1fr;gap:6%}
+ .digits{font-size:min(8.7vw,135px)}
+ .visit{grid-template-columns:40% 60%;position:relative;isolation:isolate;align-items:center;background:#286758}
+ .invite{padding:4.2vw 0 4.2vw max(5vw, (100vw - 1376px) / 2);z-index:1}
+ .visit img{grid-column:2;grid-row:1}
+ .visit:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#286758 40%,transparent 54%)}
+ .location{grid-template-columns:1.12fr 1fr;gap:7%}
+ .facade{grid-row:1}
+ .footer-row{flex-direction:row;justify-content:space-between}
+}
+@media(min-width:650px) and (max-width:799px){.rating>svg{display:none}.rating{gap:4%;padding-inline:2vw}.reviews{font-size:16px}.rating strong{font-size:36px}.stars svg{width:14px;height:14px}}
+@media(min-width:960px){
+ :root{--bar:0px;--gap:clamp(12px,1.1vw,18px)}
+ .top{min-height:clamp(92px,7.6vw,115px)}
+ .brand{font-size:32px}
+ .nav{display:flex;gap:clamp(18px,2.6vw,46px)}
+ .menu,.dock{display:none}
+ .top .cta,.visit .cta,.finish .cta{display:flex}
+ .hero{grid-template-columns:minmax(0,39fr) minmax(0,61fr);margin-top:12px}
+ .hero-copy{padding:clamp(39px,3.45vw,53px) min(3.25vw,50px) min(2.3vw,36px)}
+ .feature{min-height:0;aspect-ratio:4/3;width:100%;align-self:stretch;min-width:0}
+ .feature figcaption{inset:auto 4.5% 5%}
+ h1{font-size:min(5.92vw,91px)}
+ .hero-copy p{font-size:clamp(16px,1.6vw,24.5px);margin-top:min(1.5vw,23px);max-width:18em}
+ .city{margin:0 0 min(1.6vw,25px) min(.75vw,12px)}
+ .rating{padding:min(1.5vw,23px) min(3.25vw,50px);gap:6%}
+ .rating strong{font-size:min(4.5vw,69px)}
+ .rating>svg{width:24px;height:24px}
+ .stars svg{width:min(1.5vw,23px);height:min(1.5vw,23px)}
+ .shelf{grid-template-columns:46fr 25fr 29fr;grid-template-rows:1fr 1fr}
+ .service.photo:not(.room),.service.room{grid-row:1/3;grid-column:1;aspect-ratio:auto;padding:min(2.5vw,40px)}
+ .service.room{grid-column:3;aspect-ratio:4/5;width:100%;min-width:0}
+ .service h3{font-size:min(2.34vw,37px)}
+ .service.photo:not(.room) h3{font-size:min(4.8vw,74px)}
+ .therapy,.nutrition{min-height:auto;padding:min(2.15vw,34px)}
+ .tag{font-size:12px}
+ .classes{padding-block:min(6.2vw,100px)}
+ .hours{grid-template-columns:1.7fr 1fr;gap:7%}
+ .invite .cta{width:fit-content;margin-top:30px}
+ .invite h2{font-size:min(5vw,84px);max-width:7em}
+ .finish{display:flex;align-items:center;justify-content:space-between;padding:6% 5.5%}
+ .finish h2{font-size:min(5.65vw,88px)}
+ .social{gap:35px}
+}
+@media(min-width:960px) and (max-width:1120px){
+ .nav{gap:16px}.nav a,.top .cta{font-size:13px}.cta{padding-inline:16px}.brand{font-size:27px}
+}
+@media(max-width:359px){
+ .city{font-size:9px}.rating{padding-inline:5%}.rating>svg{width:16px}.stars{gap:2px}
+ .social{gap:12px}.social a{font-size:13px}.service:not(.photo){padding:12px}.service h3{font-size:18px}
+ .cta{padding-inline:12px}
+}
+@media(hover:hover){
+ .cta:hover,.zoom:hover,.close:hover{background:var(--petroleo);color:white}
+ .rating:hover{background:#ccebe5}
+ .route:hover{color:var(--azul)}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .cta,.zoom,.close,.rating,.route{transition:background-color .22s,color .22s}
+ .rating>svg,.route svg{transition:transform .22s}
+ .rating:hover>svg,.route:hover svg{transform:translate(2px,-2px)}
+}
+</style>
+</head>
+<body id="inicio">
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M20.9 11.8a9 9 0 0 1-13.4 7.9L2.6 21l1.3-4.8a9 9 0 1 1 17-4.4Z"/><path fill="currentColor" stroke="none" d="M8.4 6.9c-.8 0-1.8 1.3-1.8 2.6 0 2.8 4.7 7.6 8.3 7.6 1.3 0 2.6-1 2.6-2.3 0-.4-.3-.5-.6-.7l-2.1-1c-.4-.2-.6-.1-.9.3l-.8 1c-.2.2-.4.2-.7 0a8.5 8.5 0 0 1-3-2.7c-.3-.4-.2-.6 0-.8l.7-.9c.2-.2.2-.5 0-.9l-.8-1.9c-.2-.4-.5-.3-.9-.3Z"/></symbol>
+ <symbol id="mark" viewBox="0 0 48 44"><g fill="currentColor" stroke="none"><circle cx="24" cy="14" r="5.8"/><path d="M1 1 18 21Q24 28 30 21L47 1 31 38C28 45 20 45 17 38Z"/><path d="M8 40C-10 18 7 0 24 0S58 18 40 40C44 22 37 3 24 3S4 22 8 40M7 30Q8 12 16 6Q0 14 7 30M41 30Q40 12 32 6Q48 14 41 30" fill-rule="evenodd"/></g></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.4-8 12-8 12s-8-6.6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.37 6.93L23 9l-5.53 5.36L18.8 22 12 18.4 5.2 22l1.33-7.64L1 9l7.63-1.07Z"/></symbol>
+ <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r=".5"/></symbol>
+</svg>
+<div class="preview">Prévia criada por <strong>IAcuca</strong> para apresentação. Não é o site oficial.</div>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#inicio" aria-label="AtivaClin, início"><img src="img/00-logo.jpg" alt="" width="39" height="35"><span>Ativa<b>Clin</b></span></a>
+  <nav aria-label="Navegação principal" class="nav"><a href="#atendimentos">Atendimentos</a><a href="#turmas">Turmas</a><a href="#horarios">Horários</a><a href="#localizacao">Localização</a></nav>
+  <a class="cta" href="https://wa.me/message/YCJOWKBUO7J5J1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar aula experimental</a>
+  <details class="menu">
+   <summary>Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></summary>
+   <nav aria-label="Seções"><a href="#atendimentos">Atendimentos</a><a href="#turmas">Turmas</a><a href="#horarios">Horários</a><a href="#localizacao">Localização</a></nav>
+  </details>
+ </div>
+</header>
+<main>
+ <section class="wrap hero" aria-labelledby="chamada">
+  <div class="hero-copy panel">
+   <div class="city"><svg aria-hidden="true"><use href="#pin"/></svg>Ribeira do Pombal · BA</div>
+   <h1 id="chamada">Põe seu<br>corpo na<br><span>Ativa.</span></h1>
+   <p>Pilates, fisioterapia, nutrição e massoterapia na Av. Hildete&nbsp;Lomanto.</p>
+  </div>
+  <figure class="feature">
+   <img class="cover" src="img/02-cadillac.jpg" alt="Aparelho Cadillac com molas e alças no estúdio de Pilates da AtivaClin" width="1600" height="1200" fetchpriority="high">
+   <figcaption><span class="caption">Estúdio de Pilates</span><button class="zoom" type="button" aria-label="Ampliar foto do estúdio de Pilates" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></figcaption>
+  </figure>
+  <a class="rating" href="https://www.google.com/maps/place/AtivaClin/@-10.8413812,-38.5433604,17z/data=!3m1!4b1!4m6!3m5!1s0x711f1cfaf6a01c9:0xea59c8c72b12ee8!8m2!3d-10.8413812!4d-38.5433604!16s%2Fg%2F11y6q4111m" target="_blank" rel="noopener">
+   <strong>5,0</strong>
+   <span class="reviews"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>31 avaliações no Google</span>
+   <svg aria-hidden="true"><use href="#out"/></svg>
+  </a>
+ </section>
+ <section class="wrap services" id="atendimentos" aria-labelledby="quatro">
+  <div class="tag"><svg aria-hidden="true"><use href="#mark"/></svg>Atendimentos</div>
+  <h2 id="quatro">Quatro jeitos de entrar <em>na Ativa.</em></h2>
+  <div class="shelf">
+   <article class="service photo">
+    <img class="cover" src="img/03-bolas-barras.jpg" alt="Bolas de Pilates junto às barras e molas do aparelho" width="1600" height="1200">
+    <small aria-hidden="true">01</small>
+    <div><h3>Pilates</h3><p>Aparelhos, molas e bolas.</p></div>
+   </article>
+   <article class="service therapy"><small aria-hidden="true">02</small><h3>Fisioterapia</h3></article>
+   <article class="service nutrition"><small aria-hidden="true">03</small><h3>Nutrição</h3></article>
+   <article class="service photo room">
+    <img class="cover" src="img/06-consultorio.jpg" alt="Sala de atendimento com maca, mesa e nicho decorativo na parede" width="1600" height="1200">
+    <small aria-hidden="true">04</small>
+    <div><h3>Massoterapia</h3><p>Sala de atendimento</p></div>
+   </article>
+  </div>
+ </section>
+ <div class="program">
+  <section class="classes panel wrap" id="turmas" aria-labelledby="fase">
+   <div class="motif" aria-hidden="true"><svg viewBox="0 0 48 44"><use href="#mark"/></svg></div>
+   <div><div class="tag"><svg aria-hidden="true"><use href="#mark"/></svg>Turmas</div><h2 id="fase">Para cada fase.</h2></div>
+   <p>Turmas de Pilates para a <em>terceira idade</em> e Pilates para <em>gestantes.</em></p>
+  </section>
+  <section class="wrap hours" id="horarios" aria-labelledby="das-seis">
+   <div>
+    <div class="tag"><svg aria-hidden="true"><use href="#mark"/></svg>Horários</div>
+    <h2 id="das-seis">Das 6 às 22.</h2>
+    <div class="digits" aria-hidden="true">06h<svg viewBox="0 0 24 24"><path d="M1 12h21m-8-8 8 8-8 8"/></svg>22h</div>
+    <p class="week">Segunda a sexta</p>
+    <p class="weekend">Sábado e domingo fechado.</p>
+   </div>
+   <img src="img/04-barrel.jpg" alt="Barrel de madeira e alça no estúdio de Pilates" width="1600" height="1200">
+  </section>
+ </div>
+ <section class="visit" aria-labelledby="visita">
+  <div class="invite">
+   <h2 id="visita">Venha conhecer.</h2>
+   <p>Agende uma aula experimental.</p>
+   <a class="cta light" href="https://wa.me/message/YCJOWKBUO7J5J1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar aula experimental</a>
+  </div>
+  <img src="img/05-parede-entrada.jpg" alt="Painel da AtivaClin com luz verde e canto arredondado na entrada" width="1600" height="1200">
+ </section>
+ <section class="wrap location" id="localizacao" aria-labelledby="onde">
+  <figure class="facade"><img src="img/01-fachada.jpg" width="1600" height="1200" alt="Fachada branca com o letreiro azul e verde-água da AtivaClin e porta de vidro"></figure>
+  <div>
+   <div class="tag"><svg aria-hidden="true"><use href="#mark"/></svg>Localização</div>
+   <h2 id="onde">Av. Hildete Lomanto, <em>1425</em></h2>
+   <p>Centro, próximo à Ramon Auto Center.<br>Ribeira do Pombal, BA</p>
+   <a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/place/AtivaClin/@-10.8413812,-38.5433604,17z/data=!3m1!4b1!4m6!3m5!1s0x711f1cfaf6a01c9:0xea59c8c72b12ee8!8m2!3d-10.8413812!4d-38.5433604!16s%2Fg%2F11y6q4111m"><svg aria-hidden="true"><use href="#pin"/></svg>Ver rota no Google Maps<svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+ </section>
+ <section class="wrap finish panel" aria-label="Agendamento">
+  <h2>#EstouNa<span>Ativa</span></h2>
+  <a class="cta light" href="https://wa.me/message/YCJOWKBUO7J5J1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar aula experimental</a>
+ </section>
+</main>
+<footer class="wrap footer-row">
+ <a href="#inicio" class="brand" aria-label="AtivaClin, voltar ao início"><span>Ativa<b>Clin</b></span></a>
+ <div class="social">
+  <a href="https://www.instagram.com/ativaclin/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>@ativaclin</a>
+  <a href="tel:+5575999316057"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 3H5a2 2 0 0 0-2 2c0 7.9 8.1 16 16 16a2 2 0 0 0 2-2v-3.4l-5-2-1.9 2.3a16 16 0 0 1-6-6L10.4 8Z"/></svg>(75) 99931-6057</a>
+ </div>
+</footer>
+<div class="dock"><a class="cta" href="https://wa.me/message/YCJOWKBUO7J5J1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar aula experimental</a></div>
+<dialog aria-label="Estúdio de Pilates"><button type="button" class="close" aria-label="Fechar foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></dialog>
+<script>
+const menu = document.querySelector('.menu');
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+const dialog = document.querySelector('dialog');
+const zoom = document.querySelector('.zoom');
+if (typeof dialog.showModal === 'function') {
+  zoom.hidden = false;
+  zoom.addEventListener('click', () => {
+    if (!dialog.querySelector('img')) {
+      const full = document.querySelector('.feature img').cloneNode();
+      full.className = '';
+      dialog.prepend(full);
+    }
+    dialog.showModal();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('.close')) dialog.close();
+  });
+}
+</script>
+</body>
+</html>
